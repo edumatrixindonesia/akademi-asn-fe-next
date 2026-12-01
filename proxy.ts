@@ -12,4 +12,4 @@ export const proxy = (request: NextRequest) => {
   return NextResponse.redirect(new URL(destination, request.url), 308);
 };
 
-export const config = { matcher: "/(bimbel-les-privat-.+)" };
+export const config = { matcher: ["/(bimbel-les-privat-.+)", "/bimbel-cpns-pppk/:slug"] };

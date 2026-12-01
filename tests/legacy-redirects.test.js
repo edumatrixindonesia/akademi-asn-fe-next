@@ -10,7 +10,7 @@ test("every legacy redirect lands on a URL in the sitemap", async () => {
     [...sitemap.matchAll(/<loc>https?:\/\/[^/<]+([^<]*)<\/loc>/g)].map((match) => match[1]),
   );
 
-  expect(legacyRedirects).toHaveLength(499 * 4);
+  expect(legacyRedirects).toHaveLength(499 * 5);
   expect(legacyRedirects.filter(({ destination }) => !paths.has(destination))).toEqual([]);
 });
 
@@ -20,6 +20,7 @@ test("old WordPress URLs redirect permanently to their location page", async () 
     ["/bimbel-les-privat-pppk-di-banjar/", "/bimbel-pppk/kalimantan-selatan/kabupaten-banjar"],
     ["/bimbel-les-privat-bumn-di-solo/", "/bimbel-bumn/jawa-tengah/kota-surakarta"],
     ["/bimbel-les-privat-cpns-pppk-bumn-di-madura/", "/jawa-timur"],
+    ["/bimbel-cpns-pppk/bandar-lampung/", "/lampung/kota-bandar-lampung"],
   ];
 
   for (const [oldPath, newPath] of cases) {

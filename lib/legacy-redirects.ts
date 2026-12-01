@@ -512,9 +512,18 @@ const legacyFamilies = {
   "cpns-pppk-bumn": "",
 };
 
-export const legacyRedirects = Object.entries(legacyFamilies).flatMap(([oldFamily, family]) =>
-  Object.entries(legacyLocationSlugs).map(([slug, path]) => ({
-    source: `/bimbel-les-privat-${oldFamily}-di-${slug}`,
-    destination: `${family}${path}`,
+export const legacyRedirects = [
+  ...Object.entries(legacyFamilies).flatMap(([oldFamily, family]) =>
+    Object.entries(legacyLocationSlugs).map(([slug, path]) => ({
+      source: `/bimbel-les-privat-${oldFamily}-di-${slug}`,
+      destination: `${family}${path}`,
+    })),
+  ),
+  // The old site also served /bimbel-cpns-pppk/<slug>/, still requested from
+  // old links; it covered more than one exam track, so it goes to the home
+  // location page.
+  ...Object.entries(legacyLocationSlugs).map(([slug, path]) => ({
+    source: `/bimbel-cpns-pppk/${slug}`,
+    destination: path,
   })),
-);
+];
