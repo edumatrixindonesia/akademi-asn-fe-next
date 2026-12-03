@@ -6,6 +6,11 @@ import {
   konsultasiPage,
   pageKonsultasiUrl,
 } from "../data/contact";
+import {
+  leadSourceCookie,
+  penandaGoogleAds,
+  serializeAdsClick,
+} from "../lib/lead-source";
 import { siteUrl } from "../lib/site-url";
 
 // WIB is UTC+7. Nevita holds the 00.00 WIB Giliran on 2026-10-22.
@@ -93,3 +98,40 @@ test(
     );
   },
 );
+
+test("/konsultasi adds the Penanda Google Ads for a Google Ads visitor", () => {
+  const text = (cookie) => {
+    const headers = cookie ? { cookie } : {};
+    const response = GET(
+      new Request("https://akademi-asn.test/konsultasi?topik=Tryout+CPNS", {
+        headers,
+      }),
+    );
+    return new URL(response.headers.get("location")).searchParams.get("text");
+  };
+
+  expect(text()).toEndWith("Mohon info selengkapnya...");
+  expect(text("other=1")).toEndWith("Mohon info selengkapnya...");
+
+  const cookie = `x=1; ${leadSourceCookie}=${serializeAdsClick({
+    campaignId: "123",
+    network: "g",
+    matchType: "e",
+    device: "m",
+  })}`;
+  expect(text(cookie)).toEndWith(
+    "Mohon info selengkapnya... Saya menemukan Akademi ASN melalui Google.\n\n(Campaign ID: 123 | Network: Google Search | Match: Exact | Device: Mobile)",
+  );
+
+  // Ads without ValueTrack params (gclid only) still get the sentence.
+  expect(
+    penandaGoogleAds(
+      `${leadSourceCookie}=${serializeAdsClick({ campaignId: "", network: "", matchType: "", device: "" })}`,
+    ),
+  ).toBe(" Saya menemukan Akademi ASN melalui Google.");
+
+  // A crafted cookie cannot inject text: invalid values are dropped.
+  expect(
+    penandaGoogleAds(`${leadSourceCookie}=ads=1&c=1%0AHack&n=zz&d=${"x".repeat(41)}`),
+  ).toBe(" Saya menemukan Akademi ASN melalui Google.\n\n(Network: zz)");
+});

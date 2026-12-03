@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
-import { GoogleAnalytics } from "@next/third-parties/google";
+import { GoogleAnalytics, GoogleTagManager } from "@next/third-parties/google";
 import { Poppins } from "next/font/google";
+import LeadSourceTracker from "@/components/shared/lead-source-tracker";
 import { openGraphBase, organizationJsonLd, siteUrl } from "./shared-metadata";
 import "./globals.css";
 
@@ -49,11 +50,24 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
+  const gtmId = process.env.NEXT_PUBLIC_GTM_ID;
   const gaId = process.env.NEXT_PUBLIC_GA_ID;
 
   return (
     <html lang="id" className={`${poppins.variable} h-full antialiased`}>
+      {/* Unset in dev so local visits are not tracked. */}
+      {gtmId && <GoogleTagManager gtmId={gtmId} />}
       <body className="min-h-full flex flex-col">
+        {gtmId && (
+          <noscript>
+            <iframe
+              src={`https://www.googletagmanager.com/ns.html?id=${gtmId}`}
+              height="0"
+              width="0"
+              style={{ display: "none", visibility: "hidden" }}
+            />
+          </noscript>
+        )}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -62,9 +76,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
 
         {children}
+        <LeadSourceTracker />
       </body>
-      {/* Unset in dev so local visits are not tracked. */}
-      {gaId && <GoogleAnalytics gaId={gaId} />}
+      {/* GA4 moves into GTM; load it directly only until GTM is set, so no
+          pageview is lost or counted twice. */}
+      {!gtmId && gaId && <GoogleAnalytics gaId={gaId} />}
     </html>
   );
 }

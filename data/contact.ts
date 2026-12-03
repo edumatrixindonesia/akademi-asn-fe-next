@@ -87,12 +87,20 @@ export const pageKonsultasiUrl =
       [offer, page, location && `wilayah ${location}`].filter(Boolean).join(" "),
     );
 
+// The prefilled Konsultasi chat, before any Penanda Google Ads.
+export const getKonsultasiMessage = (
+  topic: string = defaultKonsultasiTopic,
+  now = Date.now(),
+): string =>
+  `Halo Kak ${getKonsultasiAdmin(now).name} ${siteUrl}, Saya ingin bertanya tentang ${topic}. Mohon info selengkapnya...`;
+
 export const getKonsultasiWhatsappUrl = (
   topic: string = defaultKonsultasiTopic,
   now = Date.now(),
+  penanda = "",
 ): string => {
   const admin = getKonsultasiAdmin(now);
-  const message = `Halo Kak ${admin.name} ${siteUrl}, Saya ingin bertanya tentang ${topic}. Mohon info selengkapnya...`;
+  const message = getKonsultasiMessage(topic, now) + penanda;
 
   return `https://api.whatsapp.com/send?phone=${admin.phone}&text=${encodeURIComponent(message)}`;
 };

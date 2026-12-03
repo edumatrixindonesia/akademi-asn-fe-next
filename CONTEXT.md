@@ -139,6 +139,14 @@ _Avoid_: shift, sesi
 **Nomor Call Center**:
 The one published Akademi ASN phone number, identical on every page and in structured data so local search sees a consistent NAP. Wherever it is shown, it links to that number on WhatsApp, never to the rotating Admin Konsultasi.
 
+**Lead Source**:
+Where a visitor came from before starting a Konsultasi: Google Ads, Organic, Social, TikTok, YouTube, Referral, or Direct / Others. It is set when the visitor lands and lasts for the browser session. A Google Ads click always wins: once set, a later visit from another source does not replace it.
+_Avoid_: traffic source, channel
+
+**Penanda Google Ads**:
+The sentence "Saya menemukan Akademi ASN melalui Google." and a line of campaign info (campaign, network, match type, device), added to the Konsultasi chat of a visitor whose Lead Source is Google Ads, so the Admin Konsultasi can tell an ad lead from any other. Visitors from other Lead Sources get the chat unchanged.
+_Avoid_: pesan ads, template ads
+
 **Link Bio**:
 The standalone page linked from the Akademi ASN Instagram bio. It sends visitors to Konsultasi, the exam-track landing pages, and the newest Artikel. It is not a landing page and is kept out of search results.
 _Avoid_: linktree, halaman links
