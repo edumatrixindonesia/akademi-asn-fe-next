@@ -6,8 +6,8 @@ const get = (path) => fetch(new URL(path, baseUrl));
 const pages = [
   {
     path: "/di-yogyakarta",
-    title: "Bimbel CPNS PPPK BUMN di DI Yogyakarta | Akademi ASN",
-    h1: "Bimbel CPNS PPPK BUMN di DI Yogyakarta",
+    title: "Bimbel CPNS di DI Yogyakarta Terbaik Bimbingan Persiapan CPNS PPPK BUMN | Akademi ASN",
+    h1: "Bimbel CPNS di DI Yogyakarta Terbaik Bimbingan Persiapan CPNS PPPK BUMN",
   },
   {
     path: "/bimbel-cpns/jawa-barat/kota-bandung",
@@ -46,12 +46,12 @@ for (const { path, title, h1 } of pages) {
   });
 }
 
-// Issue 02: the home family targets the combined term, so it does not compete
-// with /bimbel-cpns/<X> for "bimbel cpns <X>", and stays within SERP limits.
-test("a home location page has its own short meta title and description", async () => {
+// Issue 02: the owner kept the long "Bimbel CPNS di <X> Terbaik ..." title;
+// only the description is short.
+test("a home location page has its own title and a short description", async () => {
   const html = await (await get("/jawa-tengah/kota-semarang")).text();
   const title = html.match(/<title>(.*?)<\/title>/)[1];
-  expect(title).toBe("Bimbel CPNS PPPK BUMN di Semarang | Akademi ASN");
+  expect(title).toBe("Bimbel CPNS di Semarang Terbaik Bimbingan Persiapan CPNS PPPK BUMN | Akademi ASN");
 
   const cpnsHtml = await (await get("/bimbel-cpns/jawa-tengah/kota-semarang")).text();
   expect(cpnsHtml.match(/<title>(.*?)<\/title>/)[1]).not.toBe(title);

@@ -6,10 +6,13 @@ import { formatRupiah } from "@/lib/utils";
 
 // Meta title and description of Home and Home location pages. Home location
 // pages also use them as h1 and lead; Home keeps its longer h1, which it ranks
-// with. "CPNS PPPK BUMN" keeps Home location pages off "bimbel cpns <X>", which
-// /bimbel-cpns/<X> targets.
+// with. Owner decision (2026-12-16): Home location titles stay "Bimbel CPNS di
+// <X> Terbaik ..." even though they run past 60 characters and share
+// "bimbel cpns <X>" with /bimbel-cpns/<X>; do not shorten them.
 export const jumbotronHomeMeta = (wilayah?: string) => ({
-  title: wilayah ? `Bimbel CPNS PPPK BUMN di ${wilayah}` : "Bimbel CPNS PPPK BUMN Terbaik",
+  title: wilayah
+    ? `Bimbel CPNS di ${wilayah} Terbaik Bimbingan Persiapan CPNS PPPK BUMN`
+    : "Bimbel CPNS PPPK BUMN Terbaik",
   description: `Persiapan CPNS, PPPK, dan BUMN${wilayah ? ` di ${wilayah}` : ""}: kelas online & les privat, latihan soal, tryout CAT, dan materi SKD & SKB.`,
 });
 
