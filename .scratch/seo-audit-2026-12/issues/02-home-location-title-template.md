@@ -1,6 +1,6 @@
 # 02. Home location title template: over length and competing with /bimbel-cpns
 
-Status: ready-for-agent
+Status: done
 
 Covers audit findings 2 and 3. Both come from one line: `jumbotronHomeText` in `data/jumbotron.ts:10`. The same text is the `h1`, the meta title (`app/(site)/[...locations]/page.tsx:19`), and the start of the meta description.
 
@@ -31,7 +31,7 @@ Make the home family target the combined term and leave "Bimbel CPNS di <X>" to 
 
 ## Verification
 
-- [ ] `bun run lint` and `bun run typecheck` pass.
+- [x] `bun run lint` and `bun run typecheck` pass.
 - [ ] On staging: `curl -s <staging>/aceh | grep -o '<title>[^<]*'` returns a title of 60 characters or fewer that differs from `/bimbel-cpns/aceh`.
 - [ ] New OpenSEO audit (no credits) reports 0 `title-too-long` and 0 `meta-description-too-long` on the home family.
 - [ ] After production deploy, 4 to 6 weeks: in Search Console, "bimbel cpns pekanbaru" and "bimbel cpns banda aceh" show one main page each, and its position improves.
@@ -45,3 +45,10 @@ Make the home family target the combined term and leave "Bimbel CPNS di <X>" to 
 - Meta description: its own sentence, at most 155 characters, names `<X>` once.
 - Split `jumbotronHomeText` (`data/jumbotron.ts`) into separate `h1` and meta fields. The home `h1` stays unchanged (the homepage ranks at position 10 with it). The home location `h1` becomes `Bimbel CPNS PPPK BUMN di <X>`.
 - Verify on staging before production.
+
+2026-12-16, implementation:
+
+- `jumbotronHomeText` became `jumbotronHomeMeta` (`data/jumbotron.ts`). `jumbotronHome` keeps the old `h1` and lead as literals.
+- Checked on a local dev server (production region-service): `/` title 43, `/kepulauan-bangka-belitung` 64, `/dki-jakarta/kota-jakarta-selatan/kebayoran-baru/kramat-pela` 65; every description is 155 characters or fewer. Titles for long location names stay over 60, as accepted.
+- Staging, the new OpenSEO audit, and the Search Console check are still open: they need a deploy.
+- `tests/location-html.test.js` has three failures from before this change: the `/bimbel-cpns`, `/bimbel-pppk`, and `/bimbel-bumn` title expectations no longer match the live titles.

@@ -6,8 +6,8 @@ const get = (path) => fetch(new URL(path, baseUrl));
 const pages = [
   {
     path: "/di-yogyakarta",
-    title: "Bimbel CPNS di DI Yogyakarta Terbaik Bimbingan Persiapan CPNS PPPK BUMN",
-    h1: "Bimbel CPNS di DI Yogyakarta Terbaik Bimbingan Persiapan CPNS PPPK BUMN",
+    title: "Bimbel CPNS PPPK BUMN di DI Yogyakarta | Akademi ASN",
+    h1: "Bimbel CPNS PPPK BUMN di DI Yogyakarta",
   },
   {
     path: "/bimbel-cpns/jawa-barat/kota-bandung",
@@ -45,6 +45,22 @@ for (const { path, title, h1 } of pages) {
     expect(new URL(ogUrl).pathname).toBe(path);
   });
 }
+
+// Issue 02: the home family targets the combined term, so it does not compete
+// with /bimbel-cpns/<X> for "bimbel cpns <X>", and stays within SERP limits.
+test("a home location page has its own short meta title and description", async () => {
+  const html = await (await get("/jawa-tengah/kota-semarang")).text();
+  const title = html.match(/<title>(.*?)<\/title>/)[1];
+  expect(title).toBe("Bimbel CPNS PPPK BUMN di Semarang | Akademi ASN");
+
+  const cpnsHtml = await (await get("/bimbel-cpns/jawa-tengah/kota-semarang")).text();
+  expect(cpnsHtml.match(/<title>(.*?)<\/title>/)[1]).not.toBe(title);
+
+  const description = html.match(/<meta name="description" content="([^"]*)"/)[1].replaceAll("&amp;", "&");
+  expect(description.length).toBeLessThanOrEqual(155);
+  expect(description.split("Semarang")).toHaveLength(2);
+  expect(description.startsWith("Bimbel CPNS PPPK BUMN")).toBe(false);
+});
 
 test("a regency page that was not prerendered is cached after its first visit", async () => {
   const path = "/bimbel-cpns/jawa-tengah/kota-semarang";

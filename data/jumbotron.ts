@@ -4,19 +4,20 @@ import { hargaPaketTryoutSkd } from "@/data/daftar-produk";
 import { tahunSeleksi } from "@/data/tahun-seleksi";
 import { formatRupiah } from "@/lib/utils";
 
-// Home and Home location pages reuse this text as meta title and description.
-// Home omits the location; Home location pages pass it.
-export const jumbotronHomeText = (wilayah?: string) => {
-  const title = `Bimbel CPNS ${wilayah ? `di ${wilayah} ` : ""}Terbaik Bimbingan Persiapan CPNS PPPK BUMN`;
-  return {
-    title,
-    description: `${title}. Tersedia kelas online & les privat, materi terarah, latihan soal, tryout CAT, TWK, TIU, TKP, dan SKB lengkap.`,
-  };
-};
+// Meta title and description of Home and Home location pages. Home location
+// pages also use them as h1 and lead; Home keeps its longer h1, which it ranks
+// with. "CPNS PPPK BUMN" keeps Home location pages off "bimbel cpns <X>", which
+// /bimbel-cpns/<X> targets.
+export const jumbotronHomeMeta = (wilayah?: string) => ({
+  title: wilayah ? `Bimbel CPNS PPPK BUMN di ${wilayah}` : "Bimbel CPNS PPPK BUMN Terbaik",
+  description: `Persiapan CPNS, PPPK, dan BUMN${wilayah ? ` di ${wilayah}` : ""}: kelas online & les privat, latihan soal, tryout CAT, dan materi SKD & SKB.`,
+});
 
 export const jumbotronHome = (konsultasiUrl: KonsultasiUrl) =>
   ({
-    ...jumbotronHomeText(),
+    title: "Bimbel CPNS Terbaik Bimbingan Persiapan CPNS PPPK BUMN",
+    description:
+      "Bimbel CPNS Terbaik Bimbingan Persiapan CPNS PPPK BUMN. Tersedia kelas online & les privat, materi terarah, latihan soal, tryout CAT, TWK, TIU, TKP, dan SKB lengkap.",
     backgroundImage: "/img/section/bg-bimbel-cpns-pppk-bumn.webp",
     heroImage: "/img/section/bimbel-cpns-pppk-bumn-terbaik.webp",
     heroImageAlt: "Bimbel CPNS PPPK BUMN Terbaik",
@@ -83,7 +84,7 @@ export const jumbotronHomeLocation = (
 ) =>
   ({
     ...jumbotronHome(konsultasiUrl),
-    ...jumbotronHomeText(location),
+    ...jumbotronHomeMeta(location),
     heroImageAlt: `Bimbel CPNS PPPK BUMN Terbaik di ${location}`,
   }) satisfies JumbotronProps;
 

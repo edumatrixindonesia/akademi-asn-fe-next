@@ -10,6 +10,11 @@ test("home HTML declares Indonesian and absolute canonical and Open Graph URLs",
   }
   expect(html).toMatch(/<html\b[^>]*\blang="id"/);
   expect([...html.matchAll(/<h1\b/g)]).toHaveLength(1);
+  // Issue 02: short meta title; the h1 keeps the text the homepage ranks with.
+  expect(html.match(/<title>(.*?)<\/title>/)[1]).toBe("Bimbel CPNS PPPK BUMN Terbaik | Akademi ASN");
+  expect(html).toMatch(/<h1\b[^>]*>Bimbel CPNS Terbaik Bimbingan Persiapan CPNS PPPK BUMN<\/h1>/);
+  const description = html.match(/<meta name="description" content="([^"]*)"/)[1].replaceAll("&amp;", "&");
+  expect(description.length).toBeLessThanOrEqual(155);
   expect(html).toContain("Keunggulan Bimbel Akademi ASN");
   expect(html).toContain("Program Persiapan Siap Lulus CPNS");
   expect(html).toContain('id="paket-program"');
