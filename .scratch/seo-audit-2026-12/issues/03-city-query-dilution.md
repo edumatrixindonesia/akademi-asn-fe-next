@@ -1,6 +1,6 @@
 # 03. City queries spread across district and village pages
 
-Status: ready-for-agent
+Status: done
 
 ## Evidence
 
@@ -32,3 +32,9 @@ Options to evaluate once decided (no change before then):
 - Add one contextual link from every district and village page to its city/regency page in the same family (home, CPNS, PPPK, BUMN). The anchor follows the family, e.g. "Bimbel CPNS di Semarang" on CPNS, "Bimbel CPNS PPPK BUMN di Semarang" on home (match issue 02 wording). The agent picks the placement (below the intro or Jangkauan). Today the only link is the breadcrumb, anchor "Semarang".
 - Correction to the draft: the five Jakarta cities, Kota Semarang, and Kota Bandung already have hand-written intros in `data/intro.ts`; they are inside the 72 intro regions.
 - No intro for Kota Pekanbaru: it is outside the 72 regions (ADR 0001) and has 3 impressions.
+
+2026-12-16, implementation:
+
+- The Intro on every district and village page ends with "Lihat juga <a>{track} di {city}</a>.", linking to the city/regency page in the same family (`cityLink` in `components/sections/intro.tsx`, built in `introLocation`, `data/intro.ts`). Province and regency pages get no link.
+- Checked on a local dev server (production region-service): CPNS, home, PPPK, and BUMN district and village pages link to the right city page. Links always resolve inside the page set: ancestors come from the location tree, and every regency has a page (ADR 0001).
+- The verification checkbox stays open: it needs 6 to 8 weeks of Search Console data after deploy.

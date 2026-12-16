@@ -86,3 +86,27 @@ test("the template names the parent by its short name", () => {
 
   expect(intro.description).toContain("Coblong berada di Bandung.");
 });
+
+// Issue 03: district and village pages point at their city/regency page, the
+// page that owns "bimbel <track> <city>", in the same page family.
+const jawaTengah = region("33", "Jawa Tengah", "/jawa-tengah");
+const kotaSemarang = region("33.74", "Kota Semarang", "/jawa-tengah/kota-semarang", "Semarang");
+const pedurungan = region("33.74.08", "Pedurungan", "/jawa-tengah/kota-semarang/pedurungan");
+
+test("a district intro links to its city page in the same family", () => {
+  const intro = introCpnsLocation({ region: pedurungan, ancestors: [jawaTengah, kotaSemarang], children: [], siblings: [] }, {});
+
+  expect(intro.cityLink).toEqual({ name: "Bimbel CPNS di Semarang", href: "/bimbel-cpns/jawa-tengah/kota-semarang" });
+});
+
+test("a village intro links to its city page, not its district page", () => {
+  const village = region("33.74.08.1001", "Tlogosari Kulon", "/jawa-tengah/kota-semarang/pedurungan/tlogosari-kulon");
+  const intro = introHomeLocation({ region: village, ancestors: [jawaTengah, kotaSemarang, pedurungan], children: [], siblings: [] }, {});
+
+  expect(intro.cityLink).toEqual({ name: "Bimbel CPNS PPPK BUMN di Semarang", href: "/jawa-tengah/kota-semarang" });
+});
+
+test("province and regency intros have no city link", () => {
+  expect(introCpnsLocation({ region: jawaTengah, ancestors: [], children: [], siblings: [] }, {}).cityLink).toBeUndefined();
+  expect(introCpnsLocation({ region: kotaSemarang, ancestors: [jawaTengah], children: [], siblings: [] }, {}).cityLink).toBeUndefined();
+});

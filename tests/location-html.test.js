@@ -62,6 +62,17 @@ test("a home location page has its own short meta title and description", async 
   expect(description.startsWith("Bimbel CPNS PPPK BUMN")).toBe(false);
 });
 
+test("a district page links to its city page from the intro", async () => {
+  for (const [path, link] of [
+    ["/bimbel-cpns/jawa-tengah/kota-semarang/pedurungan", '<a href="/bimbel-cpns/jawa-tengah/kota-semarang" class="text-primary hover:underline">Bimbel CPNS di Semarang</a>'],
+    ["/jawa-tengah/kota-semarang/pedurungan", '<a href="/jawa-tengah/kota-semarang" class="text-primary hover:underline">Bimbel CPNS PPPK BUMN di Semarang</a>'],
+  ]) {
+    const html = await (await get(path)).text();
+    const intro = html.slice(html.indexOf('id="intro"'), html.indexOf('id="keunggulan-title"'));
+    expect(intro).toContain(link);
+  }
+});
+
 test("a regency page that was not prerendered is cached after its first visit", async () => {
   const path = "/bimbel-cpns/jawa-tengah/kota-semarang";
   expect((await get(path)).status).toBe(200);

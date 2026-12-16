@@ -1,5 +1,5 @@
 import type { IntroProps } from "@/components/sections/intro";
-import type { ResolvedLocation } from "@/lib/location-tree";
+import { regionLink, type ResolvedLocation } from "@/lib/location-tree";
 
 // Hand-written base texts, keyed by region `kode` (stable across slug
 // changes). Each one lands here after the owner reviews it; any region
@@ -204,34 +204,45 @@ const baseText = (location: ResolvedLocation, texts: Record<string, string>) =>
 // villages, so they only state what is true everywhere: the test content.
 // Sources: PermenPANRB 27/2021 (SKD), PP 49/2018 and BKN PPPK materi pokok
 // 2024 (PPPK), and RBB 2025/2026 test outlines (TKD and AKHLAK in both).
+// District and village pages link to their city/regency page, which owns
+// "bimbel <track> <city>" searches (.scratch/seo-audit-2026-12, issue 03).
 const introLocation =
-  (track: string, trackSentence: (nama: string) => string) =>
-  (location: ResolvedLocation, texts = introTexts) =>
-    ({
+  (track: string, basePath: string, trackSentence: (nama: string) => string) =>
+  (location: ResolvedLocation, texts = introTexts) => {
+    const city = location.ancestors[1];
+    return {
       title: `${track} di ${location.region.nama_singkat}`,
       description: `${baseText(location, texts)} ${trackSentence(location.region.nama_singkat)}`,
-    }) satisfies IntroProps;
+      ...(city && {
+        cityLink: { ...regionLink(basePath)(city), name: `${track} di ${city.nama_singkat}` },
+      }),
+    } satisfies IntroProps;
+  };
 
 export const introHomeLocation = introLocation(
   "Bimbel CPNS PPPK BUMN",
+  "",
   (nama) =>
     `Bagi peserta dari ${nama}, SKD CPNS terdiri atas TWK, TIU, dan TKP; seleksi PPPK menguji kompetensi teknis, manajerial, sosial kultural, dan wawancara; sedangkan Rekrutmen Bersama BUMN menguji kemampuan dasar dan nilai inti AKHLAK.`,
 );
 
 export const introCpnsLocation = introLocation(
   "Bimbel CPNS",
+  "/bimbel-cpns",
   (nama) =>
     `Peserta CPNS dari ${nama} menghadapi SKD berbasis CAT yang terdiri atas Tes Wawasan Kebangsaan (TWK), Tes Intelegensia Umum (TIU), dan Tes Karakteristik Pribadi (TKP).`,
 );
 
 export const introPppkLocation = introLocation(
   "Bimbel PPPK",
+  "/bimbel-pppk",
   (nama) =>
     `Peserta PPPK dari ${nama} menghadapi seleksi kompetensi teknis, kompetensi manajerial, kompetensi sosial kultural, dan wawancara.`,
 );
 
 export const introBumnLocation = introLocation(
   "Bimbel BUMN",
+  "/bimbel-bumn",
   (nama) =>
     `Peserta Rekrutmen Bersama BUMN dari ${nama} perlu menyiapkan Tes Kemampuan Dasar (TKD) dan tes nilai inti AKHLAK yang menjadi budaya kerja BUMN.`,
 );
