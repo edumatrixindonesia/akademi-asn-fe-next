@@ -5,8 +5,7 @@ import { openGraphBase } from "@/app/shared-metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      "Bimbel BUMN Terbaik - Persiapan Tes RBB TKD & AKHLAK | Akademi ASN",
+    absolute: "Bimbel BUMN Online & Offline Terbaik | Akademi ASN",
   },
   description:
     "Persiapkan tes BUMN bersama bimbel BUMN online & privat. Pelajari TKD, AKHLAK, Bahasa Inggris, Learning Agility, latihan soal, tryout, dan pembahasan.",

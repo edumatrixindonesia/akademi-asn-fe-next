@@ -182,6 +182,15 @@ test("/bimbel-cpns targets bimbel ASN with a short title and an unchanged h1", a
   expect(html).toMatch(/<h2\b[^>]*>Program Bimbel ASN Jalur CPNS untuk Persiapan SKD dan SKB<\/h2>/);
 });
 
+test("/bimbel-bumn has a short title, an unchanged h1, and a lead that names online and les", async () => {
+  const html = await (await get("/bimbel-bumn")).text();
+  const title = html.match(/<title>(.*?)<\/title>/)[1];
+  expect(title).toBe("Bimbel BUMN Online &amp; Offline Terbaik | Akademi ASN");
+  expect(title.replaceAll("&amp;", "&").length).toBeLessThanOrEqual(60);
+  expect(html).toMatch(/<h1\b[^>]*>Bimbel BUMN untuk Persiapan Tes Rekrutmen Bersama BUMN<\/h1>/);
+  expect(html).toContain("Bimbel BUMN online dan les BUMN privat untuk persiapan Rekrutmen Bersama BUMN.");
+});
+
 test("PPPK and BUMN location pages name the location in the Materi h2", async () => {
   for (const [path, h2] of [
     [

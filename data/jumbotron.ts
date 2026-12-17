@@ -50,7 +50,7 @@ export const jumbotronBumn = (konsultasiUrl: KonsultasiUrl) =>
     ...jumbotronHome(konsultasiUrl),
     title: "Bimbel BUMN untuk Persiapan Tes Rekrutmen Bersama BUMN",
     description:
-      "Persiapkan TKD, AKHLAK, Wawasan Kebangsaan, Bahasa Inggris, dan Learning Agility bersama tutor melalui kelas online maupun les privat yang disesuaikan dengan kebutuhan belajar Anda.",
+      "Bimbel BUMN online dan les BUMN privat untuk persiapan Rekrutmen Bersama BUMN. Pelajari TKD, AKHLAK, Wawasan Kebangsaan, Bahasa Inggris, dan Learning Agility bersama tutor, lengkap dengan latihan soal dan tryout.",
     heroImageAlt: "Bimbel BUMN Terbaik",
   }) satisfies JumbotronProps;
 
