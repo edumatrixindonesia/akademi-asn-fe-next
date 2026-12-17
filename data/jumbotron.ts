@@ -41,7 +41,7 @@ export const jumbotronPppk = (konsultasiUrl: KonsultasiUrl) =>
     ...jumbotronHome(konsultasiUrl),
     title: "Bimbel PPPK untuk Teknis Guru & Tenaga Kesehatan",
     description:
-      "Persiapkan seleksi PPPK dengan program belajar terarah, kelas bersama mentor, latihan soal, dan simulasi Tryout CAT sesuai kebutuhan formasi yang Anda pilih.",
+      "Bimbingan belajar PPPK untuk formasi guru, tenaga kesehatan, dan teknis. Ikuti Bootcamp Online bersama mentor atau les PPPK privat 1 on 1, lengkap dengan latihan soal dan simulasi Tryout CAT sesuai formasi yang Anda pilih.",
     heroImageAlt: "Bimbel PPPK Online & Offline Terbaik",
   }) satisfies JumbotronProps;
 

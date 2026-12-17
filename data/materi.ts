@@ -44,7 +44,7 @@ export const materiPppk = (konsultasiUrl: KonsultasiUrl) =>
     ...materiHome(konsultasiUrl),
     title: "Program Bimbel PPPK Guru, Tenaga Kesehatan, dan Teknis",
     description:
-      "Akademi ASN mendampingi persiapan seleksi kompetensi PPPK dengan materi kompetensi teknis sesuai formasi yang Anda lamar, latihan soal, dan simulasi CAT bersama tutor berpengalaman.",
+      "Kursus PPPK Akademi ASN mendampingi persiapan seleksi kompetensi dengan materi kompetensi teknis sesuai formasi yang Anda lamar, latihan soal, dan simulasi CAT bersama tutor berpengalaman.",
     items: [
       "Kompetensi Teknis PPPK Guru",
       "Kompetensi Teknis PPPK Tenaga Kesehatan",
