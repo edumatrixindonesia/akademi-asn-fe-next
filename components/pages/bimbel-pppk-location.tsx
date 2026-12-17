@@ -24,7 +24,7 @@ import { jumbotronPppkLocation } from "@/data/jumbotron";
 import { introPppkLocation } from "@/data/intro";
 import { keunggulanLocation } from "@/data/keunggulan";
 import { masterTeacher } from "@/data/master-teacher";
-import { materiPppk } from "@/data/materi";
+import { materiPppkLocation } from "@/data/materi";
 import { paketProgramLocation } from "@/data/paket-program";
 import { kelasOfflineLocation } from "@/data/kelas-offline";
 import { seleksiPppk } from "@/data/seleksi";
@@ -63,7 +63,7 @@ const BimbelPppkLocation = ({ location }: BimbelPppkLocationProps) => {
       <Intro {...introPppkLocation(location)} />
       <Keunggulan {...keunggulanLocation(label)} />
       <MasterTeacher {...masterTeacher} />
-      <Materi {...materiPppk(konsultasiUrl)} />
+      <Materi {...materiPppkLocation(konsultasiUrl, label)} />
       <PaketProgram {...paketProgramLocation(konsultasiUrl, label)} />
       {kelasOffline && <KelasOffline {...kelasOffline} />}
       <Seleksi {...seleksiPppk} />

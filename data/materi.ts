@@ -24,7 +24,7 @@ export const materiHome = (konsultasiUrl: KonsultasiUrl) =>
 export const materiCpns = (konsultasiUrl: KonsultasiUrl) =>
   ({
     ...materiHome(konsultasiUrl),
-    title: "Program Bimbel CPNS untuk Persiapan SKD dan SKB",
+    title: "Program Bimbel ASN Jalur CPNS untuk Persiapan SKD dan SKB",
     description:
       "Akademi ASN mendampingi persiapan seleksi CPNS dari SKD hingga SKB, dengan materi sesuai kisi-kisi resmi KemenPANRB, latihan soal, dan tryout CAT bersama tutor berpengalaman.",
     items: [
@@ -73,4 +73,22 @@ export const materiBumn = (konsultasiUrl: KonsultasiUrl) =>
       "Tryout & Latihan Soal BUMN",
       "Bimbingan & Konsultasi",
     ],
+  }) satisfies MateriProps;
+
+export const materiCpnsLocation = (konsultasiUrl: KonsultasiUrl, location: string) =>
+  ({
+    ...materiCpns(konsultasiUrl),
+    title: `Program Bimbel CPNS di ${location} untuk Persiapan SKD dan SKB`,
+  }) satisfies MateriProps;
+
+export const materiPppkLocation = (konsultasiUrl: KonsultasiUrl, location: string) =>
+  ({
+    ...materiPppk(konsultasiUrl),
+    title: `Program Bimbel PPPK di ${location} untuk Guru, Tenaga Kesehatan, dan Teknis`,
+  }) satisfies MateriProps;
+
+export const materiBumnLocation = (konsultasiUrl: KonsultasiUrl, location: string) =>
+  ({
+    ...materiBumn(konsultasiUrl),
+    title: `Program Bimbel BUMN di ${location} untuk Rekrutmen Bersama BUMN`,
   }) satisfies MateriProps;

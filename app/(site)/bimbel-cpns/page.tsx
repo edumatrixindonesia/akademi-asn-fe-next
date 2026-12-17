@@ -5,8 +5,7 @@ import { openGraphBase } from "@/app/shared-metadata";
 
 export const metadata: Metadata = {
   title: {
-    absolute:
-      "Bimbel CPNS Online & Offline Terbaik - Persiapan SKD & SKB | Akademi ASN",
+    absolute: "Bimbel CPNS Online & Offline Terbaik | Akademi ASN",
   },
   description:
     "Ikuti bimbel CPNS online & offline terbaik untuk persiapan SKD & SKB. Materi TWK, TIU, TKP, tryout CAT, pembahasan soal, dan pendampingan tutor.",

@@ -162,6 +162,40 @@ test("a location page names the location in the intro and section variants", asy
   expect(block(html, 'id="keunggulan-title"')).toContain(label);
   expect(block(html, 'id="paket-program"')).toContain(`Program Bimbel Privat di ${label}`);
   expect(block(html, 'id="cta-footer-title"')).toContain(label);
+
+  // Issue 05: the Materi h2 names the location; "Bimbel ASN" stays on /bimbel-cpns only.
+  expect(html).toMatch(
+    /<h2\b[^>]*>Program Bimbel CPNS di Bandung Jawa Barat untuk Persiapan SKD dan SKB<\/h2>/,
+  );
+  expect(html).not.toContain("Bimbel ASN");
+});
+
+test("/bimbel-cpns targets bimbel ASN with a short title and an unchanged h1", async () => {
+  const html = await (await get("/bimbel-cpns")).text();
+  const title = html.match(/<title>(.*?)<\/title>/)[1];
+  expect(title).toBe("Bimbel CPNS Online &amp; Offline Terbaik | Akademi ASN");
+  expect(title.replaceAll("&amp;", "&").length).toBeLessThanOrEqual(60);
+  expect(html).toMatch(
+    /<h1\b[^>]*>Bimbel CPNS Online &amp; Offline Terbaik untuk Persiapan SKD &amp; SKB<\/h1>/,
+  );
+  expect(html).toContain("Bimbel ASN jalur CPNS dengan kelas intensif persiapan SKD dan SKB.");
+  expect(html).toMatch(/<h2\b[^>]*>Program Bimbel ASN Jalur CPNS untuk Persiapan SKD dan SKB<\/h2>/);
+});
+
+test("PPPK and BUMN location pages name the location in the Materi h2", async () => {
+  for (const [path, h2] of [
+    [
+      "/bimbel-pppk/jawa-barat/kota-bandung/coblong",
+      "Program Bimbel PPPK di Coblong Bandung untuk Guru, Tenaga Kesehatan, dan Teknis",
+    ],
+    [
+      "/bimbel-bumn/dki-jakarta/kota-jakarta-pusat/gambir/gambir",
+      "Program Bimbel BUMN di Gambir untuk Rekrutmen Bersama BUMN",
+    ],
+  ]) {
+    const html = await (await get(path)).text();
+    expect(html).toContain(`>${h2}</h2>`);
+  }
 });
 
 test("Seleksi sections match the page exam tracks", async () => {

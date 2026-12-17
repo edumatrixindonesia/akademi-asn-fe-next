@@ -11,6 +11,10 @@ The parent company. Akademi ASN is an Edumatrix brand, so copy may say "Akademi 
 One of the three selection exams the tutoring covers: CPNS, PPPK, or BUMN. Always written `pppk` (never `ppk`) in URLs and identifiers. Legacy asset filenames that contain `ppk` are the only exception.
 _Avoid_: program (reserved for Paket Program)
 
+**ASN**:
+Aparatur Sipil Negara: civil servants, made up of PNS and PPPK. CPNS is one route into ASN, not a synonym for it, and BUMN employees are not ASN. Copy that targets "bimbel ASN" says which route it covers (e.g. "bimbel ASN jalur CPNS").
+_Avoid_: ASN as a synonym for CPNS
+
 **Landing page**:
 A page that sells tutoring: the home page, an exam-track page (`/bimbel-cpns`, `/bimbel-pppk`, `/bimbel-bumn`), or any location variant of those. Every landing page contains the Paket Program and Testimoni sections.
 

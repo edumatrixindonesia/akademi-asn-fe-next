@@ -32,7 +32,7 @@ export const jumbotronCpns = (konsultasiUrl: KonsultasiUrl) =>
     ...jumbotronHome(konsultasiUrl),
     title: "Bimbel CPNS Online & Offline Terbaik untuk Persiapan SKD & SKB",
     description:
-      "Kelas intensif persiapan tes CPNS dengan materi TWK, TIU, TKP, latihan soal, tryout CAT, serta pendampingan tutor.",
+      "Bimbel ASN jalur CPNS dengan kelas intensif persiapan SKD dan SKB. Materi TWK, TIU, TKP, latihan soal, tryout CAT, serta pendampingan tutor.",
     heroImageAlt: "Bimbel CPNS Online & Offline Terbaik",
   }) satisfies JumbotronProps;
 

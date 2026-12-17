@@ -24,7 +24,7 @@ import { jumbotronBumnLocation } from "@/data/jumbotron";
 import { introBumnLocation } from "@/data/intro";
 import { keunggulanLocation } from "@/data/keunggulan";
 import { masterTeacher } from "@/data/master-teacher";
-import { materiBumn } from "@/data/materi";
+import { materiBumnLocation } from "@/data/materi";
 import { paketProgramLocation } from "@/data/paket-program";
 import { kelasOfflineLocation } from "@/data/kelas-offline";
 import { seleksiBumn } from "@/data/seleksi";
@@ -63,7 +63,7 @@ const BimbelBumnLocation = ({ location }: BimbelBumnLocationProps) => {
       <Intro {...introBumnLocation(location)} />
       <Keunggulan {...keunggulanLocation(label)} />
       <MasterTeacher {...masterTeacher} />
-      <Materi {...materiBumn(konsultasiUrl)} />
+      <Materi {...materiBumnLocation(konsultasiUrl, label)} />
       <PaketProgram {...paketProgramLocation(konsultasiUrl, label)} />
       {kelasOffline && <KelasOffline {...kelasOffline} />}
       <Seleksi {...seleksiBumn} />
