@@ -84,7 +84,7 @@ Make `/bimbel-cpns` the one page that targets "bimbel asn" with accurate copy: A
 ## Verification
 
 - [x] `bun run lint` and `bun run typecheck` pass.
-- [ ] Served-HTML tests above pass against a local build.
+- [x] Served-HTML tests above pass against a local build.
 - [ ] On staging: `/bimbel-cpns` title is 51 characters, the Jumbotron description and Materi h2 contain "ASN", and no CPNS location page contains "Bimbel ASN".
 - [ ] Around 2027-01-28, Search Console (query plus page): position of "bimbel asn" on `/bimbel-cpns` versus 81.2, and whether the homepage starts to show impressions for "bimbel cpns terbaik".
 
@@ -109,5 +109,6 @@ Make `/bimbel-cpns` the one page that targets "bimbel asn" with accurate copy: A
 2026-12-17, implementation:
 
 - Done as specified. `materiCpnsLocation`, `materiPppkLocation`, and `materiBumnLocation` take the page's `locationLabel`, the same label as the Keunggulan heading.
-- The four new served-HTML assertions pass against `next dev` (region-service read from production, read-only). The "Served-HTML tests" checkbox stays open: it was not run against a production build.
-- Three "renders a location page" tests in `tests/location-html.test.js` fail on `ceab6df` too: their expected location meta titles are stale. Location meta titles are out of scope here.
+- The new served-HTML assertions pass against `next dev` and against a local production build (`next build` + `next start`, region-service read from production, read-only).
+- The three "renders a location page" tests in `tests/location-html.test.js` expected the location meta titles from before `a323dbb` (2026-11-20). Their expectations now match the current titles; the titles themselves are unchanged.
+- Full suite: 120/120 pass under `bun dev`. Against the production build, the four draft-fixture Artikel tests fail by design (the fixture exists only under `bun dev`).

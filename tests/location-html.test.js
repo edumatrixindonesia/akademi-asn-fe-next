@@ -11,17 +11,17 @@ const pages = [
   },
   {
     path: "/bimbel-cpns/jawa-barat/kota-bandung",
-    title: "Bimbel CPNS di Bandung Bimbingan SKD [TWK, TIU &amp; TKP] CPNS",
+    title: "Bimbel CPNS di Bandung Bimbingan SKD [TWK, TIU &amp; TKP] | Akademi ASN",
     h1: "Bimbel CPNS di Bandung Bimbingan SKD [TWK, TIU &amp; TKP] CPNS",
   },
   {
     path: "/bimbel-pppk/jawa-barat/kota-bandung/coblong",
-    title: "Bimbel PPPK Online &amp; Offline Terbaik di Coblong Bandung - Teknis Guru &amp; Kesehatan | Akademi ASN",
+    title: "Bimbel PPPK di Coblong Bandung Online &amp; Offline Terbaik - Teknis Guru &amp; Kesehatan | Akademi ASN",
     h1: "Bimbel PPPK di Coblong Bandung untuk Teknis Guru &amp; Tenaga Kesehatan",
   },
   {
     path: "/bimbel-bumn/dki-jakarta/kota-jakarta-pusat/gambir/gambir",
-    title: "Bimbel BUMN Terbaik di Gambir - Persiapan Tes RBB TKD &amp; AKHLAK | Akademi ASN",
+    title: "Bimbel BUMN di Gambir Terbaik - Persiapan Tes RBB TKD &amp; AKHLAK | Akademi ASN",
     h1: "Bimbel BUMN di Gambir untuk Persiapan Tes Rekrutmen Bersama BUMN",
   },
 ];
