@@ -4,7 +4,9 @@ Baseline pulled 17 December 2026 from Search Console (sc-domain:akademi-asn.com)
 
 Old title: Begini Cara PPPK Paruh Waktu Jadi Penuh Waktu dan Jadwalnya
 New title: Syarat PPPK Paruh Waktu Jadi Penuh Waktu dan Jadwalnya
-Deploy date: (set at deploy)
+Deploy date: 17 December 2026 (live 10:55 WIB, commit f37bdd4). Evaluate on 14 January 2027 (day 28) and 11 February 2027 (day 56).
+
+The same deploy also shipped ceab6df, d29f844 and 50a155b (bimbel-cpns, bimbel-pppk and location page titles and h2). They do not touch this Artikel, but read any site-wide shift with that in mind.
 
 ## Page totals
 
