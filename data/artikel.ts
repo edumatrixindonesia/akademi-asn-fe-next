@@ -241,30 +241,57 @@ export const artikel = [
   },
   {
     slug: "pppk-paruh-waktu-jadi-penuh-waktu",
-    title: "Begini Cara PPPK Paruh Waktu Jadi Penuh Waktu dan Jadwalnya",
+    title: "Syarat PPPK Paruh Waktu Jadi Penuh Waktu dan Jadwalnya",
     description:
-      "PPPK paruh waktu jadi penuh waktu diatur Permen PANRB 9/2026. Guru direncanakan diangkat otomatis mulai 1 Januari 2027. Cek tahapan dan jalur non-guru.",
+      "Syarat PPPK paruh waktu jadi penuh waktu menurut Permen PANRB 9/2026 dan pedoman teknis guru, serta rencana pengangkatan bertahap mulai 1 Januari 2027.",
     excerpt:
-      "PPPK paruh waktu jadi penuh waktu bisa lewat usulan instansi atau seleksi. Khusus guru, pemerintah menyiapkan pengangkatan otomatis mulai 1 Januari 2027.",
+      "Syarat PPPK paruh waktu jadi penuh waktu diatur Permen PANRB 9/2026 dan dirinci untuk guru pemerintah daerah dalam pedoman teknis Kemendikdasmen. Menurut Tanya Jawab Kementerian PANRB 9 November 2026, pengangkatan berlaku bertahap mulai 1 Januari 2027.",
     kategori: ["karier"],
     examTrack: ["pppk"],
     cover: {
       src: "/img/blog/cover-pppk-paruh-waktu-jadi-penuh-waktu.jpg",
-      alt: "PPPK paruh waktu: jalur jadi PPPK penuh waktu dari Akademi ASN",
+      alt: "PPPK paruh waktu: syarat dan jadwal jadi PPPK penuh waktu dari Akademi ASN",
     },
     penulis: "dimas-maulana",
     status: "published",
     publishedAt: "2026-10-16",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-17",
     focusKeyword: "pppk paruh waktu jadi penuh waktu",
-    related: ["perbedaan-cpns-dan-pppk"],
+    related: ["perbedaan-cpns-dan-pppk", "gaji-pppk", "cpns-2027"],
     references: [
       {
         title:
           "Peraturan Menteri PANRB Nomor 9 Tahun 2026 tentang Pegawai Pemerintah dengan Perjanjian Kerja Paruh Waktu",
         url: "https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026",
         publisher: "JDIH BPK",
-        accessedAt: "2026-11-05",
+        accessedAt: "2026-12-17",
+      },
+      {
+        title:
+          "Kemendikdasmen Tetapkan Pedoman Pengalihan Status Guru PPPK Paruh Waktu Daerah Menjadi PPPK Kementerian",
+        url: "https://disdik.lebakkab.go.id/berita/detail/kemendikdasmen-tetapkan-pedoman-pengalihan-status-guru-pppk-paruh-waktu-daerah-menjadi-pppk-kementerian",
+        publisher: "Dinas Pendidikan Kabupaten Lebak",
+        accessedAt: "2026-12-17",
+      },
+      {
+        title:
+          "Siaran Pers Nomor 378/HUMAS-MENPANRB/2026: Pemerintah dan DPR Sepakati Pengangkatan PPPK Paruh Waktu Menjadi Penuh Waktu, Rekrutmen CPNS Dibuka Tahun 2026",
+        url: "https://menpan.go.id/file-media/2026/11/08/final-press-release-penataan-dan-pengadaan-cpns.pdf",
+        publisher: "Kementerian PANRB",
+        accessedAt: "2026-12-17",
+      },
+      {
+        title:
+          "Tanya Jawab: Siaran Pers Penataan PPPK dan Rekrutmen CPNS 2026",
+        url: "https://menpan.go.id/posts/tanya-jawab-penataan-pppk-paruh-waktu-guru-non-asn-tenaga-kesehatan-dan-rekrutmen-cpns-2026",
+        publisher: "Kementerian PANRB",
+        accessedAt: "2026-12-17",
+      },
+      {
+        title: "Kemendikdasmen Siapkan Pengalihan Guru PPPK Paruh Waktu",
+        url: "https://gurupaudpnf.kemendikdasmen.go.id/artikel/berita/kemendikdasmen-siapkan-pengalihan-guru-pppk-paruh-waktu",
+        publisher: "Direktorat Guru PAUD dan PNF Kemendikdasmen",
+        accessedAt: "2026-12-17",
       },
       {
         title:
