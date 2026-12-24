@@ -41,7 +41,7 @@ The URLs are written without `https://` so the Tabel Klaim URL check does not pi
 
 ## 2026-12-24
 
-Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md` after the CPNS 2026 update. Sources that did not change since 16 November (KemenPANRB press release 378, PP 2/2024) stay in `2026-11-16/`; both PDFs were downloaded again and are byte-identical.
+Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md` after the CPNS 2026 update. Sources that did not change since 16 November (KemenPANRB press release 378, PP 2/2024, KepmenPANRB 321/2024) stay in `2026-11-16/`; the PDFs were downloaded again and are byte-identical.
 
 - `sumber/`: the sources new to this update. PDFs are kept byte for byte, web pages as extracted text.
 - `sscasn/`: the homepage rendered in headless Chrome, its screenshot, and `linimasa-23-instansi.txt`, the result of opening the timeline of every agency.
@@ -57,3 +57,10 @@ Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md` after the CPNS 20
 | `bkn-pppk-bisa-daftar-cpns.txt` | www.bkn.go.id/pemerintah-matangkan-kesiapan-seleksi-casn-2026-2027-prof-zudan-portal-bkn-sudah-dibuka-dan-pppk-bisa-ikut-daftar-cpns/ |
 | `kemenkes-faq-cpns-2026.txt` | casn.kemkes.go.id/Faq.rpd |
 | `permenpanrb-9-2026.pdf` | data-jdih.menpan.go.id/dokumen/2026permenpanrb009.pdf |
+| `kepmenpanrb-406-2026.pdf` | data-jdih.menpan.go.id/dokumen/2026kepmenpanrb406.pdf |
+| `bkn-pekanbaru-pppk-sekolah-rakyat.txt` | pekanbaru.bkn.go.id/home/seleksi-pppk-sekolah-rakyat-kanreg-xii-bkn/ |
+| `bkn-pekanbaru-pppk-guru-agama.txt` | pekanbaru.bkn.go.id/home/seleksi-guru-agama-guru-bp-sekolah-rakyat-bkn/ |
+| `bkn-hoaks-seleksi-kemenkes.txt` | www.bkn.go.id/beredar-informasi-seleksi-kemenkes-2026-prof-zudan-itu-hoaks-rekrutmen-asn-terintegrasi-dan-diawasi-bkn/ |
+| `kemenpanrb-pengadaan-pppk-2024.txt` | www.menpan.go.id/site/berita-terkini/akan-segera-digelar-cermati-pedoman-kebijakan-pengadaan-pppk-teknis-pppk-guru-dan-pppk-nakes |
+
+`docs/klaim/materi-tkp-cpns.md` also rests on this folder. `update-seleksi-pppk.md` holds the quotes behind the PPPK block in `data/update-seleksi.ts`.

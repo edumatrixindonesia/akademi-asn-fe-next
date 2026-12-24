@@ -3,7 +3,8 @@ import type { UpdateSeleksiProps } from "@/components/sections/update-seleksi";
 // Every claim is checked against primary sources: BKN, SSCASN, KemenPANRB,
 // Kemendikdasmen, FHCI, Kementerian BUMN, or regulation text.
 // Sources and quotes: docs/klaim/cpns-2026.md and cpns-2027.md for CPNS,
-// .scratch/update-seleksi-<pppk|bumn>/research.md for the rest. Re-check them and
+// docs/klaim/bukti/2026-12-24/update-seleksi-pppk.md for PPPK, .scratch/update-seleksi-bumn/research.md
+// for BUMN. Re-check them and
 // move `updatedAt` whenever an entry changes.
 export const updateSeleksiCpns = {
   title: "Update Informasi Seleksi CPNS 2026",
@@ -78,52 +79,67 @@ export const updateSeleksiPppk = {
   title: "Update Informasi Seleksi PPPK 2026",
   description:
     "Ringkasan informasi administratif seleksi PPPK dari kanal resmi BKN, SSCASN, dan Kementerian PANRB.",
-  updatedAt: "2026-10-10",
+  updatedAt: "2026-12-24",
   updates: [
     {
-      title: "Status PPPK 2026 Nasional",
+      title: "Status Seleksi PPPK 2026",
       description:
-        "Sampai 10 Oktober 2026, belum ada pengumuman resmi seleksi PPPK 2026 secara nasional. Seleksi PPPK yang berjalan pada 2026 adalah pengadaan tingkat instansi untuk formasi tertentu, seperti guru dan tenaga kependidikan Sekolah Rakyat.",
-      sourceLabel: "SSCASN, dicek 10 Oktober 2026",
+        "Per 24 Desember 2026, beranda SSCASN tidak menampilkan linimasa khusus seleksi PPPK nasional. Tanggal di linimasa Seleksi CASN Nasional 2026 sesuai dengan jadwal seleksi CPNS 2026 dalam surat Kepala BKN.",
+      sourceLabel:
+        "SSCASN, dicek 24 Desember 2026; Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026",
       sourceHref: "https://sscasn.bkn.go.id/",
     },
     {
-      title: "PPPK Sekolah Rakyat 2026",
+      title: "PPPK Boleh Melamar CPNS 2026",
       description:
-        "Seleksi PPPK Sekolah Rakyat 2026 memperebutkan 8.180 formasi: 3.053 guru dan 5.127 tenaga kependidikan. Seleksi kompetensi dengan CAT BKN dimulai serentak pada 17 Juli 2026 dan diikuti 118.432 peserta.",
-      sourceLabel: "BKN Kanreg XII Pekanbaru, 20 Juli 2026",
+        "Kepala BKN menyatakan seluruh PPPK pada prinsipnya boleh melamar CPNS 2026, sepanjang memenuhi persyaratan dan ketentuan yang berlaku. Menurut BKN, 1,47 juta dari sekitar 3,3 juta PPPK memenuhi syarat. Pendaftaran berlangsung sampai 27 Desember 2026 bagi 23 instansi pusat. Jika lulus, PPPK mengundurkan diri sebelum PPK menetapkan pengangkatannya sebagai calon PNS.",
+      sourceLabel:
+        "BKN, 23 November dan 21 Desember 2026; PermenPANRB 18/2026 Pasal 52",
       sourceHref:
-        "https://pekanbaru.bkn.go.id/home/seleksi-pppk-sekolah-rakyat-kanreg-xii-bkn/",
+        "https://www.bkn.go.id/pemerintah-matangkan-kesiapan-seleksi-casn-2026-2027-prof-zudan-portal-bkn-sudah-dibuka-dan-pppk-bisa-ikut-daftar-cpns/",
+      artikel: "cpns-2026",
     },
     {
       title: "PPPK Paruh Waktu",
       description:
-        "PermenPANRB Nomor 9 Tahun 2026 mengatur PPPK paruh waktu, yang berasal dari hasil seleksi ASN tahun anggaran 2024. Pejabat Pembina Kepegawaian dapat mengusulkan pengangkatannya menjadi PPPK berdasarkan ketersediaan anggaran dan hasil evaluasi kinerja.",
-      sourceLabel: "PermenPANRB No. 9 Tahun 2026, JDIH Kementerian PANRB",
+        "Pada 6 November 2026, pemerintah dan DPR menyepakati pengangkatan seluruh PPPK paruh waktu menjadi PPPK penuh waktu secara bertahap. Menurut PermenPANRB 9/2026, PPPK paruh waktu juga dapat melamar pada pengadaan PNS dan/atau PPPK, tetapi wajib mendapat persetujuan PPK atau pejabat yang berwenang.",
+      sourceLabel:
+        "Siaran pers Kementerian PANRB No. 378, 6 November 2026; PermenPANRB 9/2026 Pasal 26",
       sourceHref:
-        "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb009.pdf",
+        "https://menpan.go.id/file-media/2026/11/08/final-press-release-penataan-dan-pengadaan-cpns.pdf",
+      artikel: "pppk-paruh-waktu-jadi-penuh-waktu",
+    },
+    {
+      title: "PPPK Sekolah Rakyat 2026",
+      description:
+        "Seleksi kompetensi dengan CAT BKN yang dimulai serentak pada 17 Juli 2026 diikuti 118.432 peserta untuk 8.180 formasi: 3.053 guru dan 5.127 tenaga kependidikan. Seleksi kompetensi terpisah untuk Guru Agama dan Guru Budi Pekerti dimulai pada 6 November 2026.",
+      sourceLabel: "BKN Kanreg XII Pekanbaru, 20 Juli dan 6 November 2026",
+      sourceHref:
+        "https://pekanbaru.bkn.go.id/home/seleksi-pppk-sekolah-rakyat-kanreg-xii-bkn/",
     },
     {
       title: "Syarat Usia dan Tahapan Seleksi",
       description:
-        "Pelamar PPPK berusia paling rendah 20 tahun dan paling tinggi 1 tahun sebelum batas usia jabatan yang dilamar. Seleksinya terdiri atas seleksi administrasi dan seleksi kompetensi (teknis, manajerial, sosial kultural) serta wawancara dengan CAT BKN. Pengadaan tingkat instansi dapat memakai metode lain dengan persetujuan Menteri PANRB.",
-      sourceLabel: "PermenPANRB 6/2024 Pasal 23–40, BKN",
+        "Pelamar PPPK berusia paling rendah 20 tahun dan paling tinggi 1 tahun sebelum batas usia jabatan yang dilamar, serta memiliki pengalaman terkait bidang tugas jabatan itu. Seleksinya terdiri atas seleksi administrasi dan seleksi kompetensi (teknis, manajerial, sosial kultural), ditambah wawancara. Seleksi kompetensi dan wawancara memakai CAT BKN. Pada pengadaan tingkat instansi, seleksi kompetensi dapat memakai metode selain CAT BKN dengan pedoman yang disetujui Menteri PANRB.",
+      sourceLabel:
+        "PermenPANRB No. 18 Tahun 2026 Pasal 20, 21, 24, 34, 35, dan 38, JDIH Kementerian PANRB",
       sourceHref:
-        "https://www.bkn.go.id/wp-content/uploads/2024/08/2024permenpanrb-Pengadaan-CASN-.pdf",
+        "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb018.pdf",
     },
     {
-      title: "Kelulusan Berdasarkan Peringkat",
+      title: "Penentuan Kelulusan PPPK",
       description:
-        "Pada seleksi PPPK 2024, kelulusan ditentukan oleh peringkat terbaik, tanpa nilai ambang batas. Wawancara berbasis komputer dipakai untuk menilai integritas dan moralitas peserta.",
-      sourceLabel: "Kementerian PANRB, 23 Agustus 2024",
+        "Menurut PermenPANRB 18/2026, pelamar lulus jika memenuhi nilai ambang batas dan/atau berperingkat terbaik. Ketentuan kelulusan PPPK ditetapkan dengan Keputusan Menteri, sedangkan untuk pengadaan tingkat instansi lewat pedoman seleksi yang disetujui Menteri PANRB. Pada seleksi PPPK 2024, kelulusan ditentukan oleh peringkat terbaik, tanpa nilai ambang batas.",
+      sourceLabel:
+        "PermenPANRB 18/2026 Pasal 45; Kementerian PANRB, 23 Agustus 2024",
       sourceHref:
-        "https://www.menpan.go.id/site/berita-terkini/akan-segera-digelar-cermati-pedoman-kebijakan-pengadaan-pppk-teknis-pppk-guru-dan-pppk-nakes",
+        "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb018.pdf",
     },
     {
       title: "Pendaftaran Gratis, Hanya Lewat SSCASN",
       description:
-        "Sesuai PermenPANRB 6/2024, pengadaan ASN tidak dipungut biaya. BKN menegaskan rekrutmen ASN, baik CPNS maupun PPPK, diawasi BKN dan pendaftarannya hanya melalui portal resmi SSCASN (sscasn.bkn.go.id).",
-      sourceLabel: "BKN, 22 Januari 2026",
+        "Sesuai PermenPANRB 18/2026, pengadaan ASN tidak dipungut biaya. BKN menegaskan rekrutmen ASN, baik CPNS maupun PPPK, diawasi BKN dan pendaftarannya hanya melalui portal resmi SSCASN (sscasn.bkn.go.id).",
+      sourceLabel: "PermenPANRB 18/2026 Pasal 3; BKN, 22 Januari 2026",
       sourceHref:
         "https://www.bkn.go.id/beredar-informasi-seleksi-kemenkes-2026-prof-zudan-itu-hoaks-rekrutmen-asn-terintegrasi-dan-diawasi-bkn/",
     },

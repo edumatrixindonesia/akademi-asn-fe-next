@@ -4,3 +4,5 @@ cpns-2026 baris 213 tanpa sumber 0
 cpns-2027 baris 155 tanpa sumber 0
 kalimat 182 kutipan 275 gagal 0
 SSC 2027 selain tanggal: []
+materi-tkp-cpns: baris 165 kutipan 125 gagal 0 tanpa sumber 0 kunci tak terpakai set() | TKP di huruf C: False
+updateSeleksiPppk: kutipan 33, gagal 0
