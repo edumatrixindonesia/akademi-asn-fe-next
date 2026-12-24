@@ -38,3 +38,22 @@ Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md`, both approved by
 | `cat-bkn-faq-hlm-25.txt` | cat.bkn.go.id/faq?page=25 |
 
 The URLs are written without `https://` so the Tabel Klaim URL check does not pick them up if this text is ever copied into a Tabel Klaim.
+
+## 2026-12-24
+
+Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md` after the CPNS 2026 update. Sources that did not change since 16 November (KemenPANRB press release 378, PP 2/2024) stay in `2026-11-16/`; both PDFs were downloaded again and are byte-identical.
+
+- `sumber/`: the sources new to this update. PDFs are kept byte for byte, web pages as extracted text.
+- `sscasn/`: the homepage rendered in headless Chrome, its screenshot, and `linimasa-23-instansi.txt`, the result of opening the timeline of every agency.
+- `cek-kutipan.txt`: output of the quote check. `SHA256SUMS` works as in the earlier folder.
+
+| File in `sumber/` | URL |
+| --- | --- |
+| `permenpanrb-18-2026.pdf` | data-jdih.menpan.go.id/dokumen/2026permenpanrb018.pdf |
+| `kepmenpanrb-674-2026.pdf` | data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf |
+| `kemenpanrb-siaran-pers-409-2026.pdf` | menpan.go.id/media/2026/11/25/siaran-pers-seleksi-cpns-2026-segera-dibuka-total-kebutuhan-sebesar-154052.pdf |
+| `bkn-surat-9002-2026.pdf` | casn.pertanian.go.id/berkas/01a29924-7f1e-7231-90a9-2855887ae8e3/s-penyesuaian-jadwal-seleksi-cpns-2026-instansi.pdf |
+| `bkn-perpanjangan-pendaftaran-cpns-2026.txt` | www.bkn.go.id/prof-zudan-bkn-bersama-panselnas-perpanjang-pendaftaran-seleksi-cpns-hingga-27-desember-2026-tampung-animo-pelamar-dan-kebutuhan-instansi/ |
+| `bkn-pppk-bisa-daftar-cpns.txt` | www.bkn.go.id/pemerintah-matangkan-kesiapan-seleksi-casn-2026-2027-prof-zudan-portal-bkn-sudah-dibuka-dan-pppk-bisa-ikut-daftar-cpns/ |
+| `kemenkes-faq-cpns-2026.txt` | casn.kemkes.go.id/Faq.rpd |
+| `permenpanrb-9-2026.pdf` | data-jdih.menpan.go.id/dokumen/2026permenpanrb009.pdf |

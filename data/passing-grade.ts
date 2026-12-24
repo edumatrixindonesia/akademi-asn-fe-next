@@ -2,26 +2,27 @@ import type { PassingGradeProps } from "@/components/sections/passing-grade";
 
 export const passingGradeCpns = {
   title: "Passing Grade SKD CPNS",
-  description: "Nilai ambang batas SKD CPNS 2024 untuk pelamar kebutuhan umum:",
+  description: "Nilai ambang batas SKD CPNS 2026 untuk pelamar kebutuhan umum:",
   note: "Memenuhi passing grade tidak menjamin lanjut ke tahap berikutnya. Peserta juga harus masuk peringkat tertinggi dalam kuota 3 kali jumlah formasi.",
-  sourceLabel: "Sumber: KepmenPANRB No. 321 Tahun 2024",
-  sourceHref:
-    "https://www.bkn.go.id/storage/2024/08/2024kepmenpanrb321-Nilai-Ambang-Batas.pdf",
+  sourceLabel: "Sumber: KepmenPANRB No. 674 Tahun 2026",
+  sourceHref: "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
   scores: [
     {
       title: "Tes Wawasan Kebangsaan (TWK)",
       score: "65",
-      description: "Fokus pada integritas dan pemahaman pilar negara.",
+      description:
+        "Menguji nasionalisme, integritas, bela negara, empat konsensus kebangsaan, dan Bahasa Indonesia.",
     },
     {
       title: "Tes Intelegensia Umum (TIU)",
       score: "80",
-      description: "Mengukur logika dan kemampuan berpikir rasional.",
+      description: "Menguji kemampuan verbal, numerik, dan figural.",
     },
     {
       title: "Tes Karakteristik Pribadi (TKP)",
       score: "166",
-      description: "Menilai kecocokan perilaku dan karakter kerja.",
+      description:
+        "Menguji pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi dan komunikasi, profesionalisme, dan anti radikalisme.",
     },
   ],
 } satisfies PassingGradeProps;

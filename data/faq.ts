@@ -52,7 +52,7 @@ export const faqCpns = {
     {
       question: "Apa saja materi SKD CPNS yang dipelajari?",
       answer:
-        "SKD CPNS terdiri dari 110 soal berbasis CAT yang dikerjakan dalam 100 menit. Tes Wawasan Kebangsaan (TWK, 30 soal) menguji nasionalisme, integritas, bela negara, pilar negara, dan bahasa negara. Tes Intelegensia Umum (TIU, 35 soal) menguji kemampuan verbal, numerik, dan figural. Tes Karakteristik Pribadi (TKP, 45 soal) menguji pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi dan komunikasi, profesionalisme, dan anti-radikalisme. Ketentuan ini mengacu pada Keputusan Menteri PANRB Nomor 321 Tahun 2024, dan semua materinya dipelajari di Akademi ASN lengkap dengan latihan soal dan pembahasan.",
+        "SKD CPNS terdiri dari 110 soal berbasis CAT yang dikerjakan dalam 100 menit. Tes Wawasan Kebangsaan (TWK, 30 soal) menguji nasionalisme, integritas, bela negara, empat konsensus kebangsaan, dan Bahasa Indonesia. Tes Intelegensia Umum (TIU, 35 soal) menguji kemampuan verbal, numerik, dan figural. Tes Karakteristik Pribadi (TKP, 45 soal) menguji pelayanan publik, jejaring kerja, sosial budaya, teknologi informasi dan komunikasi, profesionalisme, dan anti-radikalisme. Ketentuan ini mengacu pada Keputusan Menteri PANRB Nomor 674 Tahun 2026, dan semua materinya dipelajari di Akademi ASN lengkap dengan latihan soal dan pembahasan.",
     },
     {
       question: "Apakah tersedia bimbel SKB CPNS?",

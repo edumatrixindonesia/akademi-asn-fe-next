@@ -5,11 +5,11 @@ import type { Artikel } from "@/lib/artikel-schema";
 export const artikel = [
   {
     slug: "cpns-2026",
-    title: "Pemerintah Siapkan Rekrutmen CPNS 2026 untuk Program Prioritas",
+    title: "Jadwal CPNS 2026 dari Pendaftaran hingga Pengumuman Hasil Akhir",
     description:
-      "CPNS 2026 akan dibuka untuk program prioritas Presiden. Cek formasi prioritas, status jadwal, syarat umum pelamar, dan tahapan seleksinya menurut sumber resmi.",
+      "Jadwal CPNS 2026: pendaftaran 27 November–27 Desember 2026, SKD Februari 2027. Cek 154.052 formasi, passing grade, dan syaratnya dari sumber resmi.",
     excerpt:
-      "Pemerintah akan membuka rekrutmen CPNS 2026 untuk mendukung program prioritas Presiden. Per 16 November 2026, jadwal tahapannya belum tercantum di beranda SSCASN.",
+      "Pendaftaran CPNS 2026 berlangsung 27 November–27 Desember 2026 dengan 154.052 formasi. SKD dijadwalkan 2–21 Februari 2027 dan hasil akhir sebelum masa sanggah 15–20 April 2027.",
     kategori: ["informasi"],
     examTrack: ["cpns"],
     cover: {
@@ -19,6 +19,7 @@ export const artikel = [
     penulis: "dimas-maulana",
     status: "published",
     publishedAt: "2026-11-16",
+    updatedAt: "2026-12-24",
     focusKeyword: "cpns 2026",
     related: [
       "perbedaan-cpns-dan-pppk",
@@ -28,37 +29,85 @@ export const artikel = [
     references: [
       {
         title:
-          "Siaran Pers Nomor 378/HUMAS-MENPANRB/2026: Pemerintah dan DPR Sepakati Pengangkatan PPPK Paruh Waktu Menjadi Penuh Waktu, Rekrutmen CPNS Dibuka Tahun 2026",
-        url: "https://menpan.go.id/file-media/2026/11/08/final-press-release-penataan-dan-pengadaan-cpns.pdf",
-        publisher: "Kementerian PANRB",
-        accessedAt: "2026-11-16",
+          "Surat Kepala BKN Nomor 9002/B-KS.04.01/SD/K/2026 tentang Penyesuaian Jadwal Seleksi Pengadaan CPNS Tahun Anggaran 2026",
+        url: "https://casn.pertanian.go.id/berkas/01a29924-7f1e-7231-90a9-2855887ae8e3/s-penyesuaian-jadwal-seleksi-cpns-2026-instansi.pdf",
+        publisher: "Badan Kepegawaian Negara, dimuat Kementerian Pertanian",
+        accessedAt: "2026-12-24",
       },
       {
         title:
-          "Peraturan Menteri PANRB Nomor 6 Tahun 2024 tentang Pengadaan Pegawai Aparatur Sipil Negara",
-        url: "https://peraturan.bpk.go.id/Details/294203/permen-panrb-no-6-tahun-2024",
-        publisher: "JDIH BPK",
-        accessedAt: "2026-11-16",
+          "Prof. Zudan: BKN Bersama Panselnas Perpanjang Pendaftaran Seleksi CPNS hingga 27 Desember 2026, Tampung Animo Pelamar dan Kebutuhan Instansi",
+        url: "https://www.bkn.go.id/prof-zudan-bkn-bersama-panselnas-perpanjang-pendaftaran-seleksi-cpns-hingga-27-desember-2026-tampung-animo-pelamar-dan-kebutuhan-instansi/",
+        publisher: "Badan Kepegawaian Negara",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Siaran Pers Nomor 409/HUMAS-MENPANRB/2026: Seleksi CPNS 2026 Segera Dibuka, Total Kebutuhan Sebesar 154.052",
+        url: "https://menpan.go.id/media/2026/11/25/siaran-pers-seleksi-cpns-2026-segera-dibuka-total-kebutuhan-sebesar-154052.pdf",
+        publisher: "Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD Tahun Anggaran 2026",
+        url: "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+        publisher: "JDIH Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Peraturan Menteri PANRB Nomor 18 Tahun 2026 tentang Pengadaan Pegawai Aparatur Sipil Negara",
+        url: "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb018.pdf",
+        publisher: "JDIH Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Pemerintah Matangkan Kesiapan Seleksi CASN 2026–2027, Prof. Zudan: Portal BKN sudah Dibuka dan PPPK Bisa Ikut Daftar CPNS",
+        url: "https://www.bkn.go.id/pemerintah-matangkan-kesiapan-seleksi-casn-2026-2027-prof-zudan-portal-bkn-sudah-dibuka-dan-pppk-bisa-ikut-daftar-cpns/",
+        publisher: "Badan Kepegawaian Negara",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Peraturan Menteri PANRB Nomor 9 Tahun 2026 tentang Pegawai Pemerintah dengan Perjanjian Kerja Paruh Waktu",
+        url: "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb009.pdf",
+        publisher: "JDIH Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title: "FAQ Seleksi CPNS Kementerian Kesehatan",
+        url: "https://casn.kemkes.go.id/Faq.rpd",
+        publisher: "Kementerian Kesehatan",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Siaran Pers Nomor 378/HUMAS-MENPANRB/2026: Pemerintah dan DPR Sepakati Pengangkatan PPPK Paruh Waktu Menjadi Penuh Waktu, Rekrutmen CPNS Dibuka Tahun 2026",
+        url: "https://menpan.go.id/file-media/2026/11/08/final-press-release-penataan-dan-pengadaan-cpns.pdf",
+        publisher: "Kementerian PANRB",
+        accessedAt: "2026-12-24",
       },
       {
         title: "SSCASN - Sistem Seleksi Calon Aparatur Sipil Negara",
         url: "https://sscasn.bkn.go.id/",
         publisher: "Badan Kepegawaian Negara",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Pemerintah dan DPR Sepakat Tingkatkan Status PPPK Paruh Waktu Menjadi Penuh Waktu Mulai 2027",
         url: "https://setneg.go.id/baca/index/pemerintah_dan_dpr_sepakat_tingkatkan_status_pppk_paruh_waktu_menjadi_penuh_waktu_mulai_2027",
         publisher: "Kementerian Sekretariat Negara",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Karo Komlik BKN: Wisudo Putro Nugroho: Poster Pembukaan CPNS 2026 yang Beredar Dipastikan HOAKS",
         url: "https://www.bkn.go.id/karo-komlik-bkn-wisudo-putro-nugroho-poster-pembukaan-cpns-2026-yang-beredar-dipastikan-hoaks/",
         publisher: "Badan Kepegawaian Negara",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
     ],
   },
@@ -136,9 +185,9 @@ export const artikel = [
     slug: "cpns-2027",
     title: "Seputar CPNS 2027 dari Jadwal Pendaftaran hingga Syarat Pelamar",
     description:
-      "CPNS 2027 kapan dibuka? Per 16 November 2026, jadwal pendaftarannya belum ada di SSCASN. Cek kelompok yang diberi kesempatan, status CPNS 2026, dan syaratnya.",
+      "CPNS 2027 kapan dibuka? Per 24 Desember 2026, jadwalnya belum ada di beranda SSCASN. Cek siapa yang diberi kesempatan, bedanya dengan CPNS 2026, dan syaratnya.",
     excerpt:
-      "Per 16 November 2026, jadwal pendaftaran CPNS 2027 belum ada di SSCASN. Siaran pers Kemendikdasmen dan Kementerian PANRB menyebut waktu seleksinya untuk kelompok tertentu, seperti guru PPPK penuh waktu.",
+      "Per 24 Desember 2026, jadwal pendaftaran CPNS 2027 belum ada di beranda SSCASN. SKD pada 2–21 Februari 2027 adalah bagian dari CPNS 2026.",
     kategori: ["informasi"],
     examTrack: ["cpns"],
     cover: {
@@ -148,7 +197,7 @@ export const artikel = [
     penulis: "dimas-maulana",
     status: "published",
     publishedAt: "2026-10-20",
-    updatedAt: "2026-11-26",
+    updatedAt: "2026-12-24",
     focusKeyword: "cpns 2027",
     related: [
       "cpns-2026",
@@ -158,84 +207,105 @@ export const artikel = [
     references: [
       {
         title:
+          "Surat Kepala BKN Nomor 9002/B-KS.04.01/SD/K/2026 tentang Penyesuaian Jadwal Seleksi Pengadaan CPNS Tahun Anggaran 2026",
+        url: "https://casn.pertanian.go.id/berkas/01a29924-7f1e-7231-90a9-2855887ae8e3/s-penyesuaian-jadwal-seleksi-cpns-2026-instansi.pdf",
+        publisher: "Badan Kepegawaian Negara, dimuat Kementerian Pertanian",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Prof. Zudan: BKN Bersama Panselnas Perpanjang Pendaftaran Seleksi CPNS hingga 27 Desember 2026, Tampung Animo Pelamar dan Kebutuhan Instansi",
+        url: "https://www.bkn.go.id/prof-zudan-bkn-bersama-panselnas-perpanjang-pendaftaran-seleksi-cpns-hingga-27-desember-2026-tampung-animo-pelamar-dan-kebutuhan-instansi/",
+        publisher: "Badan Kepegawaian Negara",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Siaran Pers Nomor 409/HUMAS-MENPANRB/2026: Seleksi CPNS 2026 Segera Dibuka, Total Kebutuhan Sebesar 154.052",
+        url: "https://menpan.go.id/media/2026/11/25/siaran-pers-seleksi-cpns-2026-segera-dibuka-total-kebutuhan-sebesar-154052.pdf",
+        publisher: "Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD Tahun Anggaran 2026",
+        url: "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+        publisher: "JDIH Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
+          "Peraturan Menteri PANRB Nomor 18 Tahun 2026 tentang Pengadaan Pegawai Aparatur Sipil Negara",
+        url: "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb018.pdf",
+        publisher: "JDIH Kementerian PANRB",
+        accessedAt: "2026-12-24",
+      },
+      {
+        title:
           "Siaran Pers Nomor 378/HUMAS-MENPANRB/2026: Pemerintah dan DPR Sepakati Pengangkatan PPPK Paruh Waktu Menjadi Penuh Waktu, Rekrutmen CPNS Dibuka Tahun 2026",
         url: "https://menpan.go.id/file-media/2026/11/08/final-press-release-penataan-dan-pengadaan-cpns.pdf",
         publisher: "Kementerian PANRB",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Press Release: Mulai 2027, Pemerintah Buka Jalan Lebih Jelas bagi Karier Guru PPPK",
         url: "https://www.kemendikdasmen.go.id/siaran-pers/16055-mulai-2027-pemerintah-buka-jalan-lebih-jelas-bagi-karier-guru-pppk",
         publisher: "Kemendikdasmen",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title: "SSCASN - Sistem Seleksi Calon Aparatur Sipil Negara",
         url: "https://sscasn.bkn.go.id/",
         publisher: "BKN",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Penataan Guru Jadi Fokus Pemerintah, Kepastian Status Disiapkan Mulai 2027",
         url: "https://www.kemendikdasmen.go.id/siaran-pers/16271-penataan-guru-jadi-fokus-pemerintah-kepastian-status-disiapkan-mulai-2027",
         publisher: "Kemendikdasmen",
-        accessedAt: "2026-11-16",
-      },
-      {
-        title:
-          "Peraturan Menteri PANRB Nomor 6 Tahun 2024 tentang Pengadaan Pegawai Aparatur Sipil Negara",
-        url: "https://jdih.menpan.go.id/dokumen-hukum/peraturan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-6-tahun-2024-tentang-p-1849",
-        publisher: "JDIH Kementerian PANRB",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Karo Komlik BKN: Wisudo Putro Nugroho: Poster Pembukaan CPNS 2026 yang Beredar Dipastikan HOAKS",
         url: "https://www.bkn.go.id/karo-komlik-bkn-wisudo-putro-nugroho-poster-pembukaan-cpns-2026-yang-beredar-dipastikan-hoaks/",
         publisher: "BKN",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title: "Pemerintah Siapkan 4.770 Kebutuhan CPNS Sekolah Kedinasan 2026",
         url: "https://www.menpan.go.id/site/berita-terkini/pemerintah-siapkan-4-770-kebutuhan-cpns-sekolah-kedinasan-2026",
         publisher: "Kementerian PANRB",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Kepala BKN: Pantau Jadwalnya, Pendaftaran Seleksi Sekolah Kedinasan Tahun 2026 Dimulai 18 Agustus",
         url: "https://www.bkn.go.id/kepala-bkn-pantau-jadwalnya-pendaftaran-seleksi-sekolah-kedinasan-tahun-2026-dimulai-18-agustus/",
         publisher: "BKN",
-        accessedAt: "2026-11-16",
-      },
-      {
-        title:
-          "Keputusan Menteri PANRB Nomor 321 Tahun 2024 tentang Nilai Ambang Batas SKD Pengadaan PNS Tahun Anggaran 2024",
-        url: "https://jdih.menpan.go.id/dokumen-hukum/keputusan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-321-tahun-2024-tentang-1851",
-        publisher: "JDIH Kementerian PANRB",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Beredar Informasi Seleksi Kemenkes 2026, Prof. Zudan: Itu Hoaks, Rekrutmen ASN Terintegrasi dan Diawasi BKN",
         url: "https://www.bkn.go.id/beredar-informasi-seleksi-kemenkes-2026-prof-zudan-itu-hoaks-rekrutmen-asn-terintegrasi-dan-diawasi-bkn/",
         publisher: "BKN",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title:
           "Peraturan Pemerintah (PP) Nomor 2 Tahun 2024 tentang Jenis dan Tarif atas Jenis Penerimaan Negara Bukan Pajak yang Berlaku pada Badan Kepegawaian Negara",
         url: "https://peraturan.bpk.go.id/Details/274668/pp-no-2-tahun-2024",
         publisher: "JDIH BPK",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
       {
         title: "Portal CAT BKN",
         url: "https://cat.bkn.go.id/faq?page=25",
         publisher: "BKN",
-        accessedAt: "2026-11-16",
+        accessedAt: "2026-12-24",
       },
     ],
   },

@@ -2,68 +2,72 @@ import type { UpdateSeleksiProps } from "@/components/sections/update-seleksi";
 
 // Every claim is checked against primary sources: BKN, SSCASN, KemenPANRB,
 // Kemendikdasmen, FHCI, Kementerian BUMN, or regulation text.
-// Sources and quotes: .scratch/update-seleksi-<cpns|pppk|bumn>/research.md. Re-check
-// them and move `updatedAt` whenever an entry changes.
+// Sources and quotes: docs/klaim/cpns-2026.md and cpns-2027.md for CPNS,
+// .scratch/update-seleksi-<pppk|bumn>/research.md for the rest. Re-check them and
+// move `updatedAt` whenever an entry changes.
 export const updateSeleksiCpns = {
   title: "Update Informasi Seleksi CPNS 2026",
   description:
     "Ringkasan informasi administratif seleksi CPNS dari kanal resmi BKN, SSCASN, Kementerian PANRB, dan Kemendikdasmen.",
-  updatedAt: "2026-10-20",
+  updatedAt: "2026-12-24",
   updates: [
     {
-      title: "Status CPNS 2026 Jalur Umum",
+      title: "Jadwal Seleksi CPNS 2026",
       description:
-        "Sampai 20 Oktober 2026, belum ada pengumuman resmi pembukaan seleksi CPNS 2026 jalur umum, termasuk jadwal pendaftaran dan jumlah formasinya. BKN memastikan poster pembukaan CPNS 2026 yang beredar pada Juni 2026 adalah hoaks.",
-      sourceLabel: "BKN, 4 Juni 2026",
+        "Pendaftaran berlangsung 27 November–27 Desember 2026 lewat SSCASN. Batasnya semula 21 Desember 2026, lalu diperpanjang bagi 23 instansi pusat. SKD dijadwalkan 2–21 Februari 2027, SKB dengan CAT 30 Maret–6 April 2027, dan pengumuman hasil akhir sebelum masa sanggah 15–20 April 2027.",
+      sourceLabel:
+        "Surat Kepala BKN No. 9002/B-KS.04.01/SD/K/2026, 21 Desember 2026",
       sourceHref:
-        "https://www.bkn.go.id/karo-komlik-bkn-wisudo-putro-nugroho-poster-pembukaan-cpns-2026-yang-beredar-dipastikan-hoaks/",
-      artikel: "cpns-2027",
+        "https://casn.pertanian.go.id/berkas/01a29924-7f1e-7231-90a9-2855887ae8e3/s-penyesuaian-jadwal-seleksi-cpns-2026-instansi.pdf",
+      artikel: "cpns-2026",
+    },
+    {
+      title: "Formasi CPNS 2026",
+      description:
+        "Pemerintah menyiapkan 154.052 formasi. Sebanyak 118.208 formasi mendukung Program Hasil Terbaik Cepat dan Program Prioritas Presiden, termasuk 70.000 formasi bidang kehutanan. Sisanya, 35.844 formasi, mengisi sektor prioritas nasional lainnya.",
+      sourceLabel: "Kementerian PANRB, 25 November 2026",
+      sourceHref:
+        "https://menpan.go.id/media/2026/11/25/siaran-pers-seleksi-cpns-2026-segera-dibuka-total-kebutuhan-sebesar-154052.pdf",
+    },
+    {
+      title: "Passing Grade dan Format SKD CPNS 2026",
+      description:
+        "Nilai ambang batas kebutuhan umum adalah 65 untuk TWK, 80 untuk TIU, dan 166 untuk TKP. SKD berisi 110 soal: TWK 30, TIU 35, dan TKP 45, dikerjakan dengan CAT BKN dalam 100 menit (130 menit bagi pelamar disabilitas netra pada kebutuhan khusus disabilitas).",
+      sourceLabel: "KepmenPANRB No. 674 Tahun 2026, JDIH Kementerian PANRB",
+      sourceHref:
+        "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+    },
+    {
+      title: "Nilai SKD CPNS 2024 Bisa Dipakai",
+      description:
+        "Pelamar CPNS 2026 dapat memakai nilai SKD 2024 jika NIK dan jenjang pendidikannya sama, nilainya memenuhi ambang batas 2026, dan lulus seleksi administrasi. Pelamar yang memakai nilai 2024 tidak dapat mengikuti SKD 2026.",
+      sourceLabel: "KepmenPANRB No. 674 Tahun 2026, JDIH Kementerian PANRB",
+      sourceHref:
+        "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+    },
+    {
+      title: "Syarat Umum dan Dasar Hukum",
+      description:
+        "PermenPANRB Nomor 18 Tahun 2026 mencabut PermenPANRB Nomor 6 Tahun 2024. Syaratnya antara lain berusia 18–35 tahun saat melamar (dapat dikecualikan untuk jabatan tertentu), tidak berstatus CPNS, PNS, prajurit TNI, atau anggota Polri, dan berpendidikan sesuai persyaratan jabatan. Nilai akhir dihitung dari 40% nilai SKD dan 60% nilai SKB.",
+      sourceLabel:
+        "PermenPANRB No. 18 Tahun 2026 Pasal 20, 40, dan 67, JDIH Kementerian PANRB",
+      sourceHref:
+        "https://data-jdih.menpan.go.id/dokumen/2026permenpanrb018.pdf",
     },
     {
       title: "Rencana CPNS 2027",
       description:
-        "Kemendikdasmen menyebut guru PPPK penuh waktu diberi kesempatan mengikuti seleksi CPNS yang pendaftarannya mulai dibuka pada awal 2027. Kemendikdasmen meminta masyarakat memantau jadwal, formasi, dan tahapan seleksi CPNS 2027 lewat kanal resmi Kementerian PANRB.",
+        "Kemendikdasmen menyebut guru PPPK penuh waktu diberi kesempatan mengikuti seleksi CPNS yang pendaftarannya mulai dibuka pada awal 2027, sesuai persyaratan dan kebutuhan formasi. Kemendikdasmen meminta masyarakat memantau jadwal, formasi, dan tahapan seleksi CPNS 2027 lewat kanal resmi Kementerian PANRB dan kanal resmi pemerintah terkait.",
       sourceLabel: "Kemendikdasmen, 19 Agustus 2026",
       sourceHref:
         "https://www.kemendikdasmen.go.id/siaran-pers/16055-mulai-2027-pemerintah-buka-jalan-lebih-jelas-bagi-karier-guru-pppk",
-    },
-    {
-      title: "CPNS Jalur Sekolah Kedinasan 2026",
-      description:
-        "Pemerintah menyiapkan 4.770 kebutuhan CPNS melalui sekolah kedinasan di sembilan instansi, naik dari 3.257 formasi sekolah kedinasan pada 2025. Pendaftarannya lewat SSCASN, dan SKD ditargetkan pada September 2026.",
-      sourceLabel: "Kementerian PANRB, 14 Agustus 2026",
-      sourceHref:
-        "https://www.menpan.go.id/site/berita-terkini/pemerintah-siapkan-4-770-kebutuhan-cpns-sekolah-kedinasan-2026",
-    },
-    {
-      title: "Dasar Hukum Pengadaan ASN",
-      description:
-        "PermenPANRB Nomor 6 Tahun 2024 tentang Pengadaan Pegawai ASN masih berlaku. Seleksi CPNS terdiri atas seleksi administrasi, SKD, dan SKB. Nilai akhir dihitung dari 40% nilai SKD dan 60% nilai SKB.",
-      sourceLabel: "JDIH Kementerian PANRB",
-      sourceHref:
-        "https://jdih.menpan.go.id/dokumen-hukum/peraturan-menteri-pendayagunaan-aparatur-negara-dan-reformasi-birokrasi-nomor-6-tahun-2024-tentang-p-1849",
-    },
-    {
-      title: "Syarat Umum Pelamar CPNS",
-      description:
-        "Syaratnya antara lain berusia 18–35 tahun saat melamar (dapat dikecualikan untuk jabatan tertentu), tidak berstatus CPNS, PNS, prajurit TNI, atau anggota Polri, bukan anggota atau pengurus partai politik, berpendidikan sesuai persyaratan jabatan, sehat jasmani dan rohani, serta bersedia ditempatkan di seluruh wilayah NKRI atau negara lain yang ditentukan instansi.",
-      sourceLabel: "PermenPANRB 6/2024 Pasal 23, BKN",
-      sourceHref:
-        "https://www.bkn.go.id/wp-content/uploads/2024/08/2024permenpanrb-Pengadaan-CASN-.pdf",
-    },
-    {
-      title: "Format SKD pada CPNS 2024",
-      description:
-        "SKD berisi 110 soal: TWK 30, TIU 35, dan TKP 45, dikerjakan dengan CAT BKN dalam 100 menit (130 menit bagi pelamar disabilitas netra pada kebutuhan khusus disabilitas). Nilai ambang batas SKD ditetapkan dengan Keputusan Menteri PANRB.",
-      sourceLabel: "KepmenPANRB No. 321 Tahun 2024, BKN",
-      sourceHref:
-        "https://www.bkn.go.id/storage/2024/08/2024kepmenpanrb321-Nilai-Ambang-Batas.pdf",
+      artikel: "cpns-2027",
     },
     {
       title: "Pendaftaran Gratis, Hanya Lewat SSCASN",
       description:
-        "Sesuai PermenPANRB 6/2024, pengadaan ASN tidak dipungut biaya. BKN menegaskan seluruh pendaftaran ASN hanya dilakukan melalui portal resmi SSCASN (sscasn.bkn.go.id), bukan melalui tautan pribadi atau situs tidak dikenal.",
-      sourceLabel: "BKN, 22 Januari 2026",
+        "Sesuai PermenPANRB 18/2026, pengadaan ASN tidak dipungut biaya. BKN menegaskan seluruh pendaftaran ASN hanya dilakukan melalui portal resmi SSCASN (sscasn.bkn.go.id), bukan melalui tautan pribadi atau situs tidak dikenal.",
+      sourceLabel: "PermenPANRB 18/2026 Pasal 3; BKN, 22 Januari 2026",
       sourceHref:
         "https://www.bkn.go.id/beredar-informasi-seleksi-kemenkes-2026-prof-zudan-itu-hoaks-rekrutmen-asn-terintegrasi-dan-diawasi-bkn/",
     },

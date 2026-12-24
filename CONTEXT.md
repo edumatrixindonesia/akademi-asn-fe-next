@@ -38,6 +38,10 @@ The regencies and cities whose districts get location pages. Every province and 
 **Jabodetabekjur**:
 The Jakarta metro regencies and cities (Jakarta, Bogor, Depok, Tangerang, Bekasi, Cianjur) whose villages also get location pages. Every Jabodetabekjur regency is also a Kabupaten Besar.
 
+**Tahun Seleksi**:
+The budget year (tahun anggaran) a selection belongs to, not the year its tests take place. CPNS 2026 is the selection for tahun anggaran 2026, even though its SKD and SKB run in 2027. A Tahun Seleksi stays current until its final results are announced.
+_Avoid_: tahun tes, exam year
+
 **Materi**:
 The subjects covered by the tutoring (e.g. TKD, Bahasa Indonesia, psikotes & wawancara), shown as a section on landing pages.
 _Avoid_: program materi (program is reserved for Paket Program)

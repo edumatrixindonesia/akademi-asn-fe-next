@@ -26,3 +26,8 @@ The Artikel targets "cpns 2027" and states the status as of 20 Oktober 2026: reg
 - Refresh `accessedAt` on every reference re-read; set `updatedAt` to the day of the change.
 
 Research behind the current version: `.scratch/update-seleksi-cpns/research.md` (2026-10-10, re-checked 2026-10-20), plus the sources listed in the Artikel's `references`.
+
+## Progress
+
+- 2026-12-24: updated for the CPNS 2026 announcement: both Artikel, the `/bimbel-cpns` block, the passing grade section, and the SKD answer in `data/faq.ts`. Sources are in `docs/klaim/bukti/2026-12-24/`. PermenPANRB 18/2026 replaces 6/2024. The ticket stays open for the CPNS 2027 announcement.
+- 2026-12-24: cannibalization check from ADR 0009 (Search Console, 17 November to 23 December): `cpns-2027` had 370 impressions, `cpns-2026` had 5, and no query was split between them.

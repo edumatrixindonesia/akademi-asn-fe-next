@@ -1,0 +1,6 @@
+# Hasil cek kutipan otomatis, 24 Desember 2026
+
+cpns-2026 baris 213 tanpa sumber 0
+cpns-2027 baris 155 tanpa sumber 0
+kalimat 182 kutipan 275 gagal 0
+SSC 2027 selain tanggal: []
