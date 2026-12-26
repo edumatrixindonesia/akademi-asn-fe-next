@@ -39,3 +39,13 @@ The three products on the Tryout page (Tryout CPNS, E-Book Modul CPNS, Paket Hem
 After discussion with management, the owner withdrew the shipping and return terms approved earlier (2026-10-06 and 2026-10-08). Akademi ASN currently has no shipping policy and does not accept returns. The `/kebijakan-pengiriman-dan-pengembalian` page, its footer link and sitemap entry, and every delivery and return term were removed. Product JSON-LD publishes no `shippingDetails` or offer-level `hasMerchantReturnPolicy`; tests assert their absence. The no-returns fact is published once, as an organization-level `MerchantReturnNotPermitted` policy in `organizationJsonLd` (`app/shared-metadata.ts`). Do not add shipping terms until management approves a shipping policy.
 
 The support email `edumatrix.id@gmail.com` (`supportEmail` in `data/contact.ts`) stays approved but is not shown on any page.
+
+## Profil Google decisions: 2026-12-26
+
+Akademi ASN had no Google Business Profile on this date. The owner agreed on the points below; the manager creates the profile.
+
+- **Name:** `Akademi ASN`, with no added keywords, tagline or city. [Google's name rules](https://support.google.com/business/answer/3038177) forbid them and can suspend the profile.
+- **Type:** service-area business with the address hidden. The only permanent sign at the office says "Edumatrix Indonesia", and Google allows a visible address only with a sign that matches the profile name. The address can be shown once an Akademi ASN sign is up.
+- **Separate from Edumatrix:** Edumatrix already has a profile at the same address with the same phone number (`0812-1552-3902`). The owner confirmed that Akademi ASN has its own programs, admins and enrolment.
+- **Phone:** a number that Edumatrix does not use. The manager has not chosen it yet. When it is known, `callCenterPhone` in `data/contact.ts` must change to the same number.
+- **Still open with the manager:** the phone number, the service areas, and the Indonesian category names.

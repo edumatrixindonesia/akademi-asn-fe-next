@@ -7,6 +7,10 @@ Marketing site for Akademi ASN, a tutoring service (bimbel) that prepares candid
 **Edumatrix**:
 The parent company. Akademi ASN is an Edumatrix brand, so copy may say "Akademi ASN by Edumatrix".
 
+**Profil Google**:
+The Google Business Profile of Akademi ASN on Google Search and Maps, separate from the one Edumatrix already has. Its name is exactly "Akademi ASN".
+_Avoid_: GBP, Google My Business
+
 **Exam track**:
 One of the three selection exams the tutoring covers: CPNS, PPPK, or BUMN. Always written `pppk` (never `ppk`) in URLs and identifiers. Legacy asset filenames that contain `ppk` are the only exception.
 _Avoid_: program (reserved for Paket Program)
