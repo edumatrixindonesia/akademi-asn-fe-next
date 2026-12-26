@@ -46,6 +46,8 @@ Akademi ASN had no Google Business Profile on this date. The owner agreed on the
 
 - **Name:** `Akademi ASN`, with no added keywords, tagline or city. [Google's name rules](https://support.google.com/business/answer/3038177) forbid them and can suspend the profile.
 - **Type:** service-area business with the address hidden. The only permanent sign at the office says "Edumatrix Indonesia", and Google allows a visible address only with a sign that matches the profile name. The address can be shown once an Akademi ASN sign is up.
-- **Separate from Edumatrix:** Edumatrix already has a profile at the same address with the same phone number (`0812-1552-3902`). The owner confirmed that Akademi ASN has its own programs, admins and enrolment.
-- **Phone:** a number that Edumatrix does not use. The manager has not chosen it yet. When it is known, `callCenterPhone` in `data/contact.ts` must change to the same number.
-- **Still open with the manager:** the phone number, the service areas, and the Indonesian category names.
+- **Separate from Edumatrix:** Edumatrix already has a profile at the same address, with the phone number `0812-1552-3902`, which Akademi ASN also used until this date. The owner confirmed that Akademi ASN has its own programs, admins and enrolment.
+- **Phone:** `0857-1221-7876` (Ista), because Edumatrix publishes the old number. It must stay equal to `callCenterPhone` in `data/contact.ts`.
+- **Service areas:** Kota Yogyakarta, Sleman, Bantul, Kulon Progo, Gunungkidul, Magelang, Klaten, Wonogiri, Boyolali, Surakarta.
+- **Status:** created and verified on 2026-12-26 (reported by the owner). No address is set. The map centres on Klaten, most likely because Klaten lies in the middle of the ten service areas; it is not an input error.
+- **Still open:** add the public profile link to `sameAs` in `app/shared-metadata.ts` once the profile shows on Google Maps.

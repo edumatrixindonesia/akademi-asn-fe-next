@@ -8,10 +8,11 @@ export const konsultasiAdmins = [
 ] as const;
 
 // The Nomor Call Center: the one published phone number, identical in the
-// footer and JSON-LD (NAP consistency). Konsultasi links still rotate.
+// footer, JSON-LD and Profil Google (NAP consistency). Edumatrix must not use
+// it. Konsultasi links still rotate.
 export const callCenterPhone = {
-  e164: "+6281215523902",
-  display: "0812-1552-3902",
+  e164: "+6285712217876",
+  display: "0857-1221-7876",
 };
 
 // Official support inbox, approved by management on 2026-10-08.

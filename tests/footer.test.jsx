@@ -7,8 +7,8 @@ import { footerDefault } from "../data/footer";
 test("Call Center link always opens published number", () => {
   const html = renderToStaticMarkup(<Footer {...footerDefault()} />);
 
-  expect(html).toContain('aria-label="Chat via WhatsApp 0812-1552-3902"');
-  expect(html).toContain('href="https://wa.me/6281215523902"');
+  expect(html).toContain('aria-label="Chat via WhatsApp 0857-1221-7876"');
+  expect(html).toContain('href="https://wa.me/6285712217876"');
   // No rotating Admin Konsultasi number is baked into the footer.
   expect(html).not.toContain("api.whatsapp.com/send?phone=");
 });
