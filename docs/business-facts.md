@@ -50,4 +50,4 @@ Akademi ASN had no Google Business Profile on this date. The owner agreed on the
 - **Phone:** `0857-1221-7876` (Ista), because Edumatrix publishes the old number. It must stay equal to `callCenterPhone` in `data/contact.ts`.
 - **Service areas:** Kota Yogyakarta, Sleman, Bantul, Kulon Progo, Gunungkidul, Magelang, Klaten, Wonogiri, Boyolali, Surakarta.
 - **Status:** created and verified on 2026-12-26 (reported by the owner). No address is set. The map centres on Klaten, most likely because Klaten lies in the middle of the ten service areas; it is not an input error.
-- **Still open:** add the public profile link to `sameAs` in `app/shared-metadata.ts` once the profile shows on Google Maps.
+- **Links:** the profile is `https://www.google.com/maps?cid=17170285847649807950` (in `sameAs`, `app/shared-metadata.ts`). Students leave a review at `https://g.page/r/CU5uFaEBHEnuEBI/review`.

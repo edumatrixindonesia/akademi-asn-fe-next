@@ -83,6 +83,8 @@ export const organizationJsonLd = {
       sameAs: [
         "https://www.instagram.com/akademiasnofficial",
         "https://www.tiktok.com/@akademi.asn",
+        // Profil Google (docs/business-facts.md).
+        "https://www.google.com/maps?cid=17170285847649807950",
       ],
       parentOrganization: edumatrix,
       // Akademi ASN accepts no returns (management, 2026-10-08). Applies to every product.
