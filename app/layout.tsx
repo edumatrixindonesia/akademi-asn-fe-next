@@ -14,6 +14,8 @@ const poppins = Poppins({
   display: "optional",
   // Let CSS request fonts so preload bandwidth goes to the LCP image.
   preload: false,
+  // Next.js 16.5 adds a resized Arial fallback; keep plain Arial so the first paint stays the same.
+  adjustFontFallback: false,
 });
 
 // Konsultasi rotation no longer depends on regeneration (docs/adr/0004-konsultasi-redirect-route.md),
