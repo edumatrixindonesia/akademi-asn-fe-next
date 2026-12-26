@@ -149,6 +149,18 @@ test("landing pages list the provinces in Jangkauan before CTA Footer", async ()
   }
 });
 
+test("landing pages link straight to the Kabupaten Besar pages of their own family", async () => {
+  for (const prefix of ["", "/bimbel-cpns", "/bimbel-pppk", "/bimbel-bumn"]) {
+    const html = await (await get(prefix || "/")).text();
+    const kotaPopuler = block(html, 'id="kota-populer"');
+    const hrefs = [...kotaPopuler.matchAll(/<a href="([^"]+)"/g)].map(([, href]) => href);
+    expect(hrefs).toContain(`${prefix}/jawa-tengah/kota-semarang`);
+    expect(hrefs).toHaveLength(34);
+    expect(hrefs.every((href) => new RegExp(`^${prefix}/[^/]+/(kota|kabupaten)-[^/]+$`).test(href))).toBe(true);
+  }
+  expect(await (await get("/bimbel-cpns/jawa-barat")).text()).not.toContain('id="kota-populer"');
+});
+
 test("a location page names the location in the intro and section variants", async () => {
   const html = await (await get("/bimbel-cpns/jawa-barat/kota-bandung")).text();
   const label = "Bandung Jawa Barat";

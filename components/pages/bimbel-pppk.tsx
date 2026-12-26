@@ -11,6 +11,7 @@ import TantanganSeleksi from "@/components/sections/tantangan-seleksi";
 import Lembaga from "@/components/sections/lembaga";
 import Testimoni from "@/components/sections/testimoni";
 import Jangkauan from "@/components/sections/jangkauan";
+import KotaPopuler from "@/components/sections/kota-populer";
 import BimbelLainnya from "@/components/sections/bimbel-lainnya";
 import CtaFooter from "@/components/sections/cta-footer";
 import ArtikelTerbaru from "@/components/sections/artikel-terbaru";
@@ -29,6 +30,7 @@ import { tantanganSeleksiPppk } from "@/data/tantangan-seleksi";
 import { lembaga } from "@/data/lembaga";
 import { testimoni } from "@/data/testimoni";
 import { jangkauanPppk } from "@/data/jangkauan";
+import { kotaPopulerPppk } from "@/data/kota-populer";
 import { bimbelLainnyaPppk } from "@/data/bimbel-lainnya";
 import { ctaFooter } from "@/data/cta-footer";
 import { faqPppk } from "@/data/faq";
@@ -37,9 +39,9 @@ import { artikelTerbaru } from "@/data/artikel-terbaru";
 import { konsultasiPage, pageKonsultasiUrl } from "@/data/contact";
 import type { Region } from "@/lib/location-tree";
 
-type BimbelPppkProps = { provinces: Region[] };
+type BimbelPppkProps = { provinces: Region[]; cities: Region[] };
 
-const BimbelPppk = ({ provinces }: BimbelPppkProps) => {
+const BimbelPppk = ({ provinces, cities }: BimbelPppkProps) => {
   const konsultasiUrl = pageKonsultasiUrl(konsultasiPage.pppk);
   const terbaru = artikelTerbaru();
   return (
@@ -57,6 +59,7 @@ const BimbelPppk = ({ provinces }: BimbelPppkProps) => {
       <Lembaga {...lembaga} />
       <Testimoni {...testimoni} />
       <Jangkauan {...jangkauanPppk(provinces)} />
+      <KotaPopuler {...kotaPopulerPppk(cities)} />
       <BimbelLainnya {...bimbelLainnyaPppk} />
       <CtaFooter {...ctaFooter(konsultasiUrl)} />
       <MediaMassa {...mediaMassa} />

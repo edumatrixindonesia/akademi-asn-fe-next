@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import HomePage from "@/components/pages/home";
-import { getProvinces } from "@/lib/region-service";
+import { getKabupatenBesar, getProvinces } from "@/lib/region-service";
 import { openGraphBase } from "@/app/shared-metadata";
 import { jumbotronHomeMeta } from "@/data/jumbotron";
 
@@ -14,5 +14,6 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  return <HomePage provinces={await getProvinces()} />;
+  const [provinces, cities] = await Promise.all([getProvinces(), getKabupatenBesar()]);
+  return <HomePage provinces={provinces} cities={cities} />;
 }

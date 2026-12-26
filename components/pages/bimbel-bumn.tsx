@@ -11,6 +11,7 @@ import TantanganSeleksi from "@/components/sections/tantangan-seleksi";
 import Lembaga from "@/components/sections/lembaga";
 import Testimoni from "@/components/sections/testimoni";
 import Jangkauan from "@/components/sections/jangkauan";
+import KotaPopuler from "@/components/sections/kota-populer";
 import BimbelLainnya from "@/components/sections/bimbel-lainnya";
 import CtaFooter from "@/components/sections/cta-footer";
 import ArtikelTerbaru from "@/components/sections/artikel-terbaru";
@@ -29,6 +30,7 @@ import { tantanganSeleksiBumn } from "@/data/tantangan-seleksi";
 import { lembaga } from "@/data/lembaga";
 import { testimoni } from "@/data/testimoni";
 import { jangkauanBumn } from "@/data/jangkauan";
+import { kotaPopulerBumn } from "@/data/kota-populer";
 import { bimbelLainnyaBumn } from "@/data/bimbel-lainnya";
 import { ctaFooter } from "@/data/cta-footer";
 import { faqBumn } from "@/data/faq";
@@ -37,9 +39,9 @@ import { artikelTerbaru } from "@/data/artikel-terbaru";
 import { konsultasiPage, pageKonsultasiUrl } from "@/data/contact";
 import type { Region } from "@/lib/location-tree";
 
-type BimbelBumnProps = { provinces: Region[] };
+type BimbelBumnProps = { provinces: Region[]; cities: Region[] };
 
-const BimbelBumn = ({ provinces }: BimbelBumnProps) => {
+const BimbelBumn = ({ provinces, cities }: BimbelBumnProps) => {
   const konsultasiUrl = pageKonsultasiUrl(konsultasiPage.bumn);
   const terbaru = artikelTerbaru();
   return (
@@ -57,6 +59,7 @@ const BimbelBumn = ({ provinces }: BimbelBumnProps) => {
       <Lembaga {...lembaga} />
       <Testimoni {...testimoni} />
       <Jangkauan {...jangkauanBumn(provinces)} />
+      <KotaPopuler {...kotaPopulerBumn(cities)} />
       <BimbelLainnya {...bimbelLainnyaBumn} />
       <CtaFooter {...ctaFooter(konsultasiUrl)} />
       <MediaMassa {...mediaMassa} />

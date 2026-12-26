@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import BimbelCpnsPage from "@/components/pages/bimbel-cpns";
-import { getProvinces } from "@/lib/region-service";
+import { getKabupatenBesar, getProvinces } from "@/lib/region-service";
 import { openGraphBase } from "@/app/shared-metadata";
 
 export const metadata: Metadata = {
@@ -14,5 +14,6 @@ export const metadata: Metadata = {
 };
 
 export default async function Page() {
-  return <BimbelCpnsPage provinces={await getProvinces()} />;
+  const [provinces, cities] = await Promise.all([getProvinces(), getKabupatenBesar()]);
+  return <BimbelCpnsPage provinces={provinces} cities={cities} />;
 }

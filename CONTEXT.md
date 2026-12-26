@@ -24,6 +24,9 @@ A landing page scoped to a region (province, regency, district, or village), wit
 **Jangkauan**:
 The section that links to the location pages one level below the current page, within the same page family: provinces on the home and exam-track pages, then that region's regencies, districts, or villages on a location page. Pages at the deepest level show no Jangkauan.
 
+**Kota Populer**:
+The section on the home and exam-track pages that links straight to every Kabupaten Besar page within the same page family, so visitors and crawlers reach the main cities without going through a province page. It sits right after Jangkauan and never appears on a location page.
+
 **Lokasi Lain**:
 The section on a location page that links to the other regions under the same parent, within the same page family (e.g. the other districts of Kota Bandung). Its heading names the parent ("Lokasi lain di Kota Bandung"), or reads "Provinsi lain" on a province page.
 _Avoid_: lokasi terdekat (siblings are not necessarily near)

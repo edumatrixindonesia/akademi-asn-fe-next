@@ -10,6 +10,7 @@ import TantanganSeleksi from "@/components/sections/tantangan-seleksi";
 import Lembaga from "@/components/sections/lembaga";
 import Testimoni from "@/components/sections/testimoni";
 import Jangkauan from "@/components/sections/jangkauan";
+import KotaPopuler from "@/components/sections/kota-populer";
 import BimbelLainnya from "@/components/sections/bimbel-lainnya";
 import CtaFooter from "@/components/sections/cta-footer";
 import ArtikelTerbaru from "@/components/sections/artikel-terbaru";
@@ -35,6 +36,7 @@ import { tantanganSeleksiHome } from "@/data/tantangan-seleksi";
 import { lembaga } from "@/data/lembaga";
 import { testimoni } from "@/data/testimoni";
 import { jangkauanHome } from "@/data/jangkauan";
+import { kotaPopulerHome } from "@/data/kota-populer";
 import { bimbelLainnyaHome } from "@/data/bimbel-lainnya";
 import { ctaFooter } from "@/data/cta-footer";
 import { faqHome } from "@/data/faq";
@@ -43,9 +45,9 @@ import { artikelTerbaru } from "@/data/artikel-terbaru";
 import { konsultasiPage, pageKonsultasiUrl } from "@/data/contact";
 import type { Region } from "@/lib/location-tree";
 
-type HomeProps = { provinces: Region[] };
+type HomeProps = { provinces: Region[]; cities: Region[] };
 
-const Home = ({ provinces }: HomeProps) => {
+const Home = ({ provinces, cities }: HomeProps) => {
   const konsultasiUrl = pageKonsultasiUrl(konsultasiPage.home);
   const terbaru = artikelTerbaru();
   return (
@@ -68,6 +70,7 @@ const Home = ({ provinces }: HomeProps) => {
       <Lembaga {...lembaga} />
       <Testimoni {...testimoni} />
       <Jangkauan {...jangkauanHome(provinces)} />
+      <KotaPopuler {...kotaPopulerHome(cities)} />
       <BimbelLainnya {...bimbelLainnyaHome} />
       <CtaFooter {...ctaFooter(konsultasiUrl)} />
       <MediaMassa {...mediaMassa} />

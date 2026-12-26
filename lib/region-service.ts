@@ -8,7 +8,7 @@ import {
 } from "./location-tree";
 
 // Each list is cached for 7 days, so at runtime the whole page set costs about
-// four requests per week per container (the rate limit is 32 per 60 seconds).
+// five requests per week per container (the rate limit is 32 per 60 seconds).
 // A cold `next build` costs more: each build worker fetches the lists itself.
 const regionListRevalidate = 604800;
 
@@ -72,6 +72,9 @@ export const getLocationOrNotFound = async (slugs: string[]) => {
 };
 
 export const getProvinces = () => fetchRegionList("type=provinsi");
+
+// The Kota Populer list on the home and exam-track pages.
+export const getKabupatenBesar = () => fetchRegionList("type=kabupaten&region=kabupaten-besar");
 
 // Only province pages are prerendered; the rest render on first visit (ISR).
 export const getProvinceParams = async () =>
