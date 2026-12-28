@@ -51,7 +51,7 @@ const Jumbotron = ({
               {cta.href.startsWith("#") ? (
                 <a href={cta.href}>{cta.label}</a>
               ) : (
-                <a href={cta.href} target="_blank" rel="noopener noreferrer">
+                <a href={cta.href} target="_blank" rel="nofollow noopener noreferrer">
                   {cta.label}
                 </a>
               )}

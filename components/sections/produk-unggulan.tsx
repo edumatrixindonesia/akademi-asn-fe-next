@@ -95,7 +95,7 @@ const ProdukUnggulan = ({ title, description, products }: ProdukUnggulanProps) =
                 <a
                   href={ctaHref}
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="nofollow noopener noreferrer"
                   aria-label={`${ctaLabel}: ${name}`}
                 >
                   {ctaLabel}

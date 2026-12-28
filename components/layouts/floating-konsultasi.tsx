@@ -12,7 +12,7 @@ const FloatingKonsultasi = ({ label, description, href }: FloatingKonsultasiProp
   <a
     href={href}
     target="_blank"
-    rel="noopener noreferrer"
+    rel="nofollow noopener noreferrer"
     aria-label={description}
     className="group fixed right-4 bottom-4 z-40 size-14 rounded-full focus-visible:outline-3 focus-visible:outline-offset-2 focus-visible:outline-green-800 md:right-6 md:bottom-6"
   >

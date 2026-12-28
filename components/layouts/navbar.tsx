@@ -24,7 +24,7 @@ export type NavbarProps = {
 // Sheet is a client component, so the navbar itself stays a Server Component.
 const Navbar = ({ logo, links, cta }: NavbarProps) => {
   const ctaLink = (
-    <a href={cta.href} target="_blank" rel="noopener noreferrer">
+    <a href={cta.href} target="_blank" rel="nofollow noopener noreferrer">
       <MessageCircleIcon />
       {cta.label}
     </a>

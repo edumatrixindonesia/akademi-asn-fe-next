@@ -54,7 +54,7 @@ const CtaFooter = ({
           size="lg"
           className="bg-cta px-6 text-white hover:bg-cta/90"
         >
-          <a href={ctaHref} target="_blank" rel="noopener noreferrer">
+          <a href={ctaHref} target="_blank" rel="nofollow noopener noreferrer">
             {ctaLabel}
           </a>
         </Button>

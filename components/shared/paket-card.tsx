@@ -75,7 +75,7 @@ const PaketCard = ({
         <a
           href={ctaHref}
           target="_blank"
-          rel="noopener noreferrer"
+          rel="nofollow noopener noreferrer"
           aria-label={`${ctaLabel}: ${name}`}
         >
           {ctaLabel}

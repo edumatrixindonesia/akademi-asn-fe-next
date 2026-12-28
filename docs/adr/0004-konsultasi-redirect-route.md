@@ -4,7 +4,7 @@ Date: 2026-10-14
 
 ## Status
 
-Accepted. Amended 2026-10-21 and 2026-12-03: see the amendments below.
+Accepted. Amended 2026-10-21, 2026-12-03 and 2026-12-28: see the amendments below.
 
 ## Context
 
@@ -40,3 +40,11 @@ The Giliran Konsultasi changed from three a day (08.00, 13.00, 17.00 WIB) to two
 ## Amendment (2026-12-03)
 
 Pages now ship one small client leaf for Konsultasi tracking: it records the Lead Source and pushes a `Click to Chat` dataLayer event. It still never rewrites an href; the route adds the Penanda Google Ads from a cookie. See `docs/adr/0010-google-ads-lead-source-cookie.md`.
+
+## Amendment (2026-12-28)
+
+The `Disallow` alone did not keep `/konsultasi` variants out of Google. Googlebot does not fetch them (server log, 2026-12-28), but from 2026-11-27 Google indexed more than 100 of them from the links alone, as "Indexed, though blocked by robots.txt". They showed without a snippet for queries such as "bimbel asn" and "les cpns terdekat", in place of the real pages.
+
+- Every Konsultasi link now carries `rel="nofollow"`, so Google stops discovering new variants.
+- The `Disallow` stays. Removing it was rejected: Googlebot would then fetch one variant per offer and location, tens of thousands of URLs, while thousands of location pages still wait to be crawled.
+- The variants already indexed are removed with a Search Console prefix removal for `https://www.akademi-asn.com/konsultasi`.

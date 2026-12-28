@@ -22,7 +22,7 @@ const LinkBioKonsultasi = ({
     <a
       href={href}
       target="_blank"
-      rel="noopener noreferrer"
+      rel="nofollow noopener noreferrer"
       className="group flex w-full items-center gap-3 rounded-2xl border bg-card px-4 py-3.5 shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-green-200 hover:shadow-lg active:scale-[0.98]"
     >
       <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-green-50 text-green-600 transition-colors duration-200 group-hover:bg-green-500 group-hover:text-white">

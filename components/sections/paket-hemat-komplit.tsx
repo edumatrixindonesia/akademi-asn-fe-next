@@ -83,7 +83,7 @@ const PaketHematKomplit = ({
             size="lg"
             className="bg-background px-8 text-lg text-primary-dark hover:bg-background/90"
           >
-            <a href={ctaHref} target="_blank" rel="noopener noreferrer">
+            <a href={ctaHref} target="_blank" rel="nofollow noopener noreferrer">
               {ctaLabel}
             </a>
           </Button>

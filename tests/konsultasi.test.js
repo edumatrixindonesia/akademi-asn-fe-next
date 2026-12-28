@@ -135,3 +135,29 @@ test("/konsultasi adds the Penanda Google Ads for a Google Ads visitor", () => {
     penandaGoogleAds(`${leadSourceCookie}=ads=1&c=1%0AHack&n=zz&d=${"x".repeat(41)}`),
   ).toBe(" Saya menemukan Akademi ASN melalui Google.\n\n(Network: zz)");
 });
+
+// Google indexed /konsultasi variants from these links even though robots.txt
+// blocks them (docs/adr/0004-konsultasi-redirect-route.md).
+const baseUrl = process.env.TEST_BASE_URL ?? "http://localhost:3000/";
+
+test("every Konsultasi link on every page type is nofollow", async () => {
+  const paths = [
+    "/",
+    "/bimbel-cpns",
+    "/bimbel-pppk/jawa-barat/kota-bandung/coblong",
+    "/tryout",
+    "/produk",
+    "/links",
+    "/blog/cpns-2026",
+  ];
+
+  for (const path of paths) {
+    const html = await (await fetch(new URL(path, baseUrl))).text();
+    const links = [...html.matchAll(/<a\b[^>]*href="\/konsultasi[^"]*"[^>]*>/g)].map(
+      ([tag]) => tag,
+    );
+
+    expect(links.length, path).toBeGreaterThan(0);
+    for (const tag of links) expect(tag, path).toMatch(/\brel="nofollow noopener noreferrer"/);
+  }
+});

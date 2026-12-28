@@ -48,7 +48,7 @@ const Materi = ({
           size="lg"
           className="mt-8 bg-cta px-6 text-white hover:bg-cta/90 w-full"
         >
-          <a href={ctaHref} target="_blank" rel="noopener noreferrer">
+          <a href={ctaHref} target="_blank" rel="nofollow noopener noreferrer">
             {ctaLabel}
           </a>
         </Button>

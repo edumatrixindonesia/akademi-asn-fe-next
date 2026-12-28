@@ -53,7 +53,7 @@ const NotFound = ({
             size="lg"
             className="bg-cta px-6 text-md text-white hover:bg-cta/90"
           >
-            <a href={konsultasiHref} target="_blank" rel="noopener noreferrer">
+            <a href={konsultasiHref} target="_blank" rel="nofollow noopener noreferrer">
               {konsultasiLabel}
             </a>
           </Button>
