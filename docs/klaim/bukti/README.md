@@ -64,3 +64,18 @@ Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md` after the CPNS 20
 | `kemenpanrb-pengadaan-pppk-2024.txt` | www.menpan.go.id/site/berita-terkini/akan-segera-digelar-cermati-pedoman-kebijakan-pengadaan-pppk-teknis-pppk-guru-dan-pppk-nakes |
 
 `docs/klaim/materi-tkp-cpns.md` also rests on this folder. `update-seleksi-pppk.md` holds the quotes behind the PPPK block in `data/update-seleksi.ts`.
+
+## 2026-12-28
+
+Covers `docs/klaim/cara-cek-hasil-seleksi-administrasi-cpns-2026.md`. The BKN letter, PermenPANRB 18/2026, and KepmenPANRB 674/2026 were downloaded again from the URLs below and are byte-identical to `bkn-surat-9002-2026.pdf`, `permenpanrb-18-2026.pdf`, and `kepmenpanrb-674-2026.pdf` in `2026-12-24/sumber/`, so they are not stored twice.
+
+- `sumber/`: the SSCASN guide, kept byte for byte.
+- `sscasn/`: the homepage text rendered in a browser, followed by the administrative-selection dates of every agency in the timeline.
+- `cek-kutipan.txt`: output of the quote check. `SHA256SUMS` works as in the earlier folders.
+
+| File | URL |
+| --- | --- |
+| `sumber/bkn-buku-panduan-sscasn-v1-1.pdf` | sscasn.bkn.go.id/assets/dokumen/buku_panduan_pendaftaran_sscasn_v1_1.pdf |
+| `2026-12-24/sumber/bkn-surat-9002-2026.pdf` | cdn3.kemenham.go.id/S-Penyesuaian%20Jadwal%20Seleksi%20CPNS%202026%20Instansi.pdf |
+| `2026-12-24/sumber/permenpanrb-18-2026.pdf` | jdih.kemenkoinfra.go.id/dokumen/file/permenpanrb/2026/2026permenpanrb018.pdf |
+| `2026-12-24/sumber/kepmenpanrb-674-2026.pdf` | casn.pertanian.go.id/berkas/01a217a8-9b51-7758-9154-2bc118959bc9/2026kepmenpanrb674.pdf |

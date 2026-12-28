@@ -4,6 +4,60 @@ import type { Artikel } from "@/lib/artikel-schema";
 // data/artikel/{slug}.mdx (lib/artikel.ts fails the build otherwise).
 export const artikel = [
   {
+    slug: "cara-cek-hasil-seleksi-administrasi-cpns-2026",
+    title: "Cara Cek Hasil Seleksi Administrasi CPNS 2026 di SSCASN",
+    description:
+      "Panduan cek hasil seleksi administrasi CPNS 2026 di SSCASN: jadwal 5–8 Januari 2027, langkah login, arti status LULUS dan TMS, serta cara sanggah.",
+    excerpt:
+      "Hasil seleksi administrasi CPNS 2026 dijadwalkan diumumkan pada 5–8 Januari 2027. Cek statusmu di halaman Resume Pendaftaran pada akun SSCASN.",
+    kategori: ["informasi", "tips"],
+    examTrack: ["cpns"],
+    cover: {
+      src: "/img/blog/cover-cara-cek-hasil-seleksi-administrasi-cpns-2026.jpg",
+      alt: "Hasil Administrasi CPNS 2026: cara cek status dan ajukan sanggah di SSCASN dari Akademi ASN",
+    },
+    penulis: "dimas-maulana",
+    status: "published",
+    publishedAt: "2026-12-28",
+    focusKeyword: "hasil seleksi administrasi cpns 2026",
+    related: ["cpns-2026", "materi-tkp-cpns", "perbedaan-cpns-dan-pppk"],
+    references: [
+      {
+        title:
+          "Surat Kepala BKN Nomor 9002/B-KS.04.01/SD/K/2026 tentang Penyesuaian Jadwal Seleksi Pengadaan CPNS Tahun Anggaran 2026",
+        url: "https://cdn3.kemenham.go.id/S-Penyesuaian%20Jadwal%20Seleksi%20CPNS%202026%20Instansi.pdf",
+        publisher: "Badan Kepegawaian Negara, dimuat Kementerian HAM",
+        accessedAt: "2026-12-28",
+      },
+      {
+        title: "Buku Panduan Aplikasi Pendaftaran Seleksi Calon ASN (SSCASN) Versi 1.1",
+        url: "https://sscasn.bkn.go.id/assets/dokumen/buku_panduan_pendaftaran_sscasn_v1_1.pdf",
+        publisher: "Badan Kepegawaian Negara",
+        accessedAt: "2026-12-28",
+      },
+      {
+        title: "SSCASN - Sistem Seleksi Calon Aparatur Sipil Negara",
+        url: "https://sscasn.bkn.go.id/",
+        publisher: "Badan Kepegawaian Negara",
+        accessedAt: "2026-12-28",
+      },
+      {
+        title:
+          "Peraturan Menteri PANRB Nomor 18 Tahun 2026 tentang Pengadaan Pegawai Aparatur Sipil Negara",
+        url: "https://jdih.kemenkoinfra.go.id/dokumen/file/permenpanrb/2026/2026permenpanrb018.pdf",
+        publisher: "Kementerian PANRB, dimuat JDIH Kemenko Infrastruktur",
+        accessedAt: "2026-12-28",
+      },
+      {
+        title:
+          "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD Tahun Anggaran 2026",
+        url: "https://casn.pertanian.go.id/berkas/01a217a8-9b51-7758-9154-2bc118959bc9/2026kepmenpanrb674.pdf",
+        publisher: "Kementerian PANRB, dimuat Kementerian Pertanian",
+        accessedAt: "2026-12-28",
+      },
+    ],
+  },
+  {
     slug: "cpns-2026",
     title: "Jadwal CPNS 2026 dari Pendaftaran hingga Pengumuman Hasil Akhir",
     description:
