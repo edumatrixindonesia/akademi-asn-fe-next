@@ -1,10 +1,10 @@
 # Tabel Klaim: rekrutmen-bersama-bumn-2026
 
-Disetujui owner: 5 November 2026
+Disetujui owner: 28 Desember 2026
 
 Sources were read on 5 November 2026. For a regulation page on `peraturan.bpk.go.id`, the location points into the PDF linked from that page. An Instagram post's date comes from its media ID, so the Artikel names only the month. Links quoted from a page are written without their scheme, because the build counts every http(s) URL in this file as a cited source.
 
-The status Klaim rest on BP BUMN only. fhcibumn.com could not be opened from this machine, and the Internet Archive holds no copy of its news page later than 17 May 2026, so its state on 13 October or 5 November 2026 could not be checked. The Verisign RDAP record for fhcibumn.com, read on 5 November 2026, shows name servers `VERIFY1-3.REGISTRAR.EU` and a last change on 24 October 2026. This note is not an Artikel Klaim. The X posts the Artikel used to cite were dropped, because under the Sumber Resmi rule they cannot back a figure, a requirement, or a rule.
+The November 2026 status Klaim rest on BP BUMN only. fhcibumn.com could not be opened from this machine at the time, and the Internet Archive held no copy of its news page later than 17 May 2026, so its state on 13 October or 5 November 2026 could not be checked. The Verisign RDAP record for fhcibumn.com, read on 5 November 2026, shows name servers `VERIFY1-3.REGISTRAR.EU` and a last change on 24 October 2026. This note is not an Artikel Klaim. The X posts the Artikel used to cite were dropped, because under the Sumber Resmi rule they cannot back a figure, a requirement, or a rule.
 
 ## Judul, excerpt, dan description
 
@@ -31,6 +31,12 @@ The status Klaim rest on BP BUMN only. fhcibumn.com could not be opened from thi
 | Rilis terbaru di halaman Rilis dan Pernyataan BP BUMN bertanggal 17 Agustus 2026 dan membahas Relawan Bakti BUMN 2026. | https://bumn.go.id/publikasi/berita/rilis | Entri teratas daftar rilis, dibuka 5 November 2026 | "Relawan Bakti BUMN 2026: Sebelas Lokasi, Satu Panggilan untuk Negeri"; "Jakarta, 17 Agustus 2026 – Badan Pengaturan Badan Usaha Milik Negara (BP BUMN) kembali menyelenggarakan Program Relawan Bakti BUMN" |
 | Halaman Karir BUMN di situs yang sama masih menautkan portal RBB 2025. | https://bumn.go.id/peluang/karir/karir-bumn | Kartu "Rekrutmen Bersama BUMN", dibuka 5 November 2026 | "Rekrutmen Bersama BUMN merupakan program yang diinisiasi oleh Kementerian BUMN yang berkolaborasi dengan Forum Human Capital Indonesia (FHCI)", lalu "Lihat Detail" yang menaut ke rekrutmenbersama2025.fhcibumn.id |
 | Pada September 2025, Forum Human Capital Indonesia (FHCI) mengumumkan lewat Instagram bahwa seluruh proses seleksi RBB 2025 telah resmi ditutup. | https://www.instagram.com/fhci.bumn/p/DOaJszXkdC6/ | Keterangan unggahan; ID media menunjukkan 10 September 2025 pukul 11.39 WIB | "Semangat Pagi #SobatBUMN #SobatFHCI Setelah perjalanan panjang yang penuh harapan dan dedikasi, seluruh rangkaian kegiatan Rekrutmen Bersama BUMN 2025 telah mencapai tahap akhir."; "Maka dari itu kami sampaikan bahwa seluruh proses seleksi telah resmi DITUTUP" |
+
+### Kapan jadwal pendaftaran dan tes RBB 2026?
+
+| Kalimat | Sumber | Lokasi | Kutipan |
+| --- | --- | --- | --- |
+| Dalam penelusuran 28 Desember 2026, kami belum menemukan jadwal pendaftaran maupun tes Rekrutmen Bersama BUMN (RBB) 2026 di halaman program dan berita resmi FHCI. | https://fhcibumn.com/program/rekrutmen-bersama-bumn-rbb-vPteSd ; https://fhcibumn.com/gallery/news | Halaman program Rekrutmen Bersama BUMN dan daftar Berita FHCI, dibuka 28 Desember 2026 | Jadwal pendaftaran dan tes RBB 2026 tidak ditemukan pada kedua halaman yang diperiksa. |
 
 ## Siapa penyelenggara Rekrutmen Bersama BUMN sekarang?
 

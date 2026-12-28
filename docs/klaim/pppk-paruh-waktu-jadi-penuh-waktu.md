@@ -1,6 +1,6 @@
 # Tabel Klaim: pppk-paruh-waktu-jadi-penuh-waktu
 
-Disetujui owner: 17 Desember 2026
+Disetujui owner: 28 Desember 2026
 
 Sources were first read on 5 November 2026; rows added or changed on 17 December 2026 were checked against sources read that day. For the regulation page on `peraturan.bpk.go.id`, the location points into the PDF linked from that page; the PDF's own Diundangkan date is not legible, so that date comes from the page's metadata. The Kemendikdasmen release is Siaran Pers Nomor 858/sipers/A6/X/2026.
 
@@ -55,11 +55,18 @@ Kepmendikdasmen Nomor 390 Tahun 2026 is not on a Kemendikdasmen domain. The Disd
 | --- | --- | --- | --- |
 | PPPK paruh waktu berstatus pegawai ASN dan diberi nomor induk PPPK (Pasal 7). | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Pasal 7 ayat (1) dan (2) | "Status kepegawaian PPPK Paruh Waktu ditetapkan sebagai pegawai ASN pada Instansi Pemerintah."; "diberikan nomor induk PPPK/nomor identitas Pegawai ASN" |
 | Masa perjanjian kerjanya ditetapkan setiap 1 tahun sampai diangkat menjadi PPPK (Pasal 14). | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Pasal 14 | "Masa perjanjian kerja PPPK Paruh Waktu ditetapkan setiap 1 (satu) tahun yang dimuat dalam perjanjian kerja sampai dengan diangkat menjadi PPPK." |
-| Jangka waktu bekerja dan jam kerjanya ditetapkan oleh Pejabat Pembina Kepegawaian (PPK) sesuai karakteristik pekerjaan (Pasal 15). | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Pasal 15 | "Pejabat Pembina Kepegawaian menetapkan jangka waktu bekerja dan jam kerja PPPK Paruh Waktu sesuai dengan karakteristik pekerjaan." |
-| Haknya berupa penghasilan sesuai ketentuan peraturan perundang-undangan (Pasal 19). | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Pasal 19 | "PPPK Paruh Waktu diberikan hak berupa penghasilan sesuai dengan ketentuan peraturan perundang-undangan." |
 | Perlu dicatat, peraturan ini tidak memakai istilah "PPPK penuh waktu". | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Seluruh teks PDF, konsiderans hingga Pasal 27 | Kata "penuh" tidak ditemukan di seluruh teks |
 | Tujuan pengalihannya disebut "PPPK" saja. | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Bab VI; Pasal 24 ayat (1) | "PENGALIHAN PPPK PARUH WAKTU MENJADI PPPK"; "pengangkatan PPPK Paruh Waktu menjadi PPPK" |
 | Kemendikdasmen dan BKN memakai istilah "PPPK penuh waktu", misalnya untuk perubahan status "dari PPPK paruh waktu menjadi PPPK penuh waktu". | https://www.kemendikdasmen.go.id/siaran-pers/16271-penataan-guru-jadi-fokus-pemerintah-kepastian-status-disiapkan-mulai-2027 ; https://www.bkn.go.id/kepala-bkn-dari-2-722-hanya-384-yang-keluar-dari-asn-mayoritas-beralih-status-dari-pppk-paruh-waktu-menjadi-pppk/ | Siaran pers, bagian "Anggaran 2027 Dukung Penataan Guru", paragraf 2; berita BKN paragraf 1 | "guru yang beralih status dari PPPK paruh waktu menjadi PPPK penuh waktu"; "beralih status kepegawaian, yakni dari PPPK Paruh Waktu menjadi PPPK Penuh Waktu" |
+
+## Apa perbedaan PPPK paruh waktu dan penuh waktu?
+
+| Kalimat | Sumber | Lokasi | Kutipan |
+| --- | --- | --- | --- |
+| Jangka waktu bekerja dan jam kerja PPPK paruh waktu ditetapkan oleh Pejabat Pembina Kepegawaian (PPK) sesuai karakteristik pekerjaan. | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Pasal 15 | "Pejabat Pembina Kepegawaian menetapkan jangka waktu bekerja dan jam kerja PPPK Paruh Waktu sesuai dengan karakteristik pekerjaan." |
+| PPPK paruh waktu berhak atas penghasilan sesuai ketentuan peraturan perundang-undangan. | https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026 | Pasal 19 | "PPPK Paruh Waktu diberikan hak berupa penghasilan sesuai dengan ketentuan peraturan perundang-undangan." |
+| Gaji PPPK penuh waktu ditentukan oleh golongan dan masa kerja golongan, dengan tunjangan sesuai ketentuan yang berlaku di instansinya. | https://peraturan.bpk.go.id/Details/147306/perpres-no-98-tahun-2020 | Pasal 2 ayat (2) dan Pasal 4 ayat (1) | "Gaji yang besarannya didasarkan golongan dan masa kerja golongan"; "diberikan tunjangan sesuai dengan tunjangan Pegawai Negeri Sipil pada Instansi Pemerintah tempat PPPK bekerja." |
+
 ## Apa syarat PPPK paruh waktu menjadi penuh waktu?
 
 | Kalimat | Sumber | Lokasi | Kutipan |

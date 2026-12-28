@@ -325,7 +325,7 @@ export const artikel = [
     penulis: "dimas-maulana",
     status: "published",
     publishedAt: "2026-10-16",
-    updatedAt: "2026-12-17",
+    updatedAt: "2026-12-28",
     focusKeyword: "pppk paruh waktu jadi penuh waktu",
     related: ["perbedaan-cpns-dan-pppk", "gaji-pppk", "cpns-2027"],
     references: [
@@ -334,7 +334,14 @@ export const artikel = [
           "Peraturan Menteri PANRB Nomor 9 Tahun 2026 tentang Pegawai Pemerintah dengan Perjanjian Kerja Paruh Waktu",
         url: "https://peraturan.bpk.go.id/Details/351339/permen-panrb-no-9-tahun-2026",
         publisher: "JDIH BPK",
-        accessedAt: "2026-12-17",
+        accessedAt: "2026-12-28",
+      },
+      {
+        title:
+          "Peraturan Presiden Nomor 98 Tahun 2020 tentang Gaji dan Tunjangan Pegawai Pemerintah dengan Perjanjian Kerja",
+        url: "https://peraturan.bpk.go.id/Details/147306/perpres-no-98-tahun-2020",
+        publisher: "JDIH BPK",
+        accessedAt: "2026-12-28",
       },
       {
         title:
@@ -438,7 +445,7 @@ export const artikel = [
     penulis: "dimas-maulana",
     status: "published",
     publishedAt: "2026-10-13",
-    updatedAt: "2026-11-05",
+    updatedAt: "2026-12-28",
     focusKeyword: "rekrutmen bersama bumn 2026",
     references: [
       {
@@ -452,6 +459,18 @@ export const artikel = [
         url: "https://bumn.go.id/peluang/karir/karir-bumn",
         publisher: "Badan Pengaturan BUMN",
         accessedAt: "2026-11-05",
+      },
+      {
+        title: "Rekrutmen Bersama BUMN (RBB)",
+        url: "https://fhcibumn.com/program/rekrutmen-bersama-bumn-rbb-vPteSd",
+        publisher: "Forum Human Capital Indonesia",
+        accessedAt: "2026-12-28",
+      },
+      {
+        title: "Berita FHCI",
+        url: "https://fhcibumn.com/gallery/news",
+        publisher: "Forum Human Capital Indonesia",
+        accessedAt: "2026-12-28",
       },
       {
         title:
