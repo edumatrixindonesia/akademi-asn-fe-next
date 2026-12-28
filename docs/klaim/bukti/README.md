@@ -70,6 +70,7 @@ Covers `docs/klaim/cpns-2026.md` and `docs/klaim/cpns-2027.md` after the CPNS 20
 Covers `docs/klaim/cara-cek-hasil-seleksi-administrasi-cpns-2026.md`. The BKN letter, PermenPANRB 18/2026, and KepmenPANRB 674/2026 were downloaded again from the URLs below and are byte-identical to `bkn-surat-9002-2026.pdf`, `permenpanrb-18-2026.pdf`, and `kepmenpanrb-674-2026.pdf` in `2026-12-24/sumber/`, so they are not stored twice.
 
 - `sumber/`: the SSCASN guide, kept byte for byte.
+- `gambar/`: two screenshots from that guide whose text the PDF text layer does not hold, with `teks-gambar.txt` as the transcript that the quote check reads.
 - `sscasn/`: the homepage text rendered in a browser, followed by the administrative-selection dates of every agency in the timeline.
 - `cek-kutipan.txt`: output of the quote check. `SHA256SUMS` works as in the earlier folders.
 

@@ -1,0 +1,3 @@
+Text read from the page images, because the PDF text layer does not hold it.
+Gambar 3.1, hlm. 17: Berikut adalah riwayat pendaftaran seleksi Anda. Pilih pendaftaran yang ingin Anda lanjutkan atau tinjau.
+Gambar 5.10, hlm. 37: Sanggah Anda sudah diterima dan saat ini sedang ditinjau oleh instansi.
