@@ -6,7 +6,7 @@
 
 **Blocked by:** owner approval to upgrade `next` (AGENTS.md: never install or upgrade a dependency without asking)
 
-**Status:** ready-for-human
+**Status:** wontfix
 
 **Category:** bug (low priority)
 
@@ -56,3 +56,7 @@ Same result for `/tidak-ada`, `/blog/tidak-ada`, `/blog/page/999`, `/bimbel-cpns
 - [ ] After a `next` upgrade (with owner approval), `curl <404 url> | grep -o '<html[^>]*>'` returns `<html lang="id" …>` and the HTML contains the `h1` "Halaman Tidak Ditemukan", the Navbar and the floating Konsultasi button.
 - [ ] The status stays `404` and the page stays `noindex`.
 - [ ] If the upgrade does not fix it, record the result under `## Comments` and decide with the owner whether to report it upstream or close as `wontfix`.
+
+## Comments
+
+- 2026-12-28: after the upgrade to Next 16.5.3, production still returns `<html id="__next_error__">` on a 404. The owner chose `wontfix`: the response is `404` and `noindex`, so search ranking is not affected. Not reported upstream.
