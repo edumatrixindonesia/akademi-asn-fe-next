@@ -1,6 +1,6 @@
 # 06. /bimbel-bumn: shorten the title and name "online" and "les" in the lead
 
-Status: ready-for-human (committed 2026-12-17 with owner approval; push and deploy still need owner approval)
+Status: done
 
 ## Why this page
 
@@ -50,9 +50,17 @@ Elsewhere on the site, "les bumn" (1 impression each on a legacy URL and a Konsu
 - [x] `bun run lint` and `bun run typecheck` pass.
 - [x] Local production build (`next build` + `next start`, region-service read from production, read-only): `/bimbel-bumn` serves the new title (50 characters), one h1 with the unchanged text, and the new lead. `/bimbel-bumn/dki-jakarta/kota-jakarta-pusat/gambir/gambir` keeps its old title and does not contain the new lead.
 - [x] `tests/location-html.test.js` (new test for `/bimbel-bumn`), `tests/home-html.test.js`, `tests/artikel-terbaru-html.test.js`: 28/28 pass against that build.
-- [ ] Staging: none exists. Check production with `curl -s https://www.akademi-asn.com/bimbel-bumn | grep -o '<title>[^<]*'` after deploy.
-- [ ] Day 28 and day 56 after deploy: page impressions and average position against the 28-day baseline (17 impressions, position 30.6), and the position of "bimbel bumn" against 29.3.
+- [x] Staging: none exists. Check production with `curl -s https://www.akademi-asn.com/bimbel-bumn | grep -o '<title>[^<]*'` after deploy.
+- [ ] Day 28 (14 January 2027) and day 56 (11 February 2027) after deploy: page impressions and average position against the 28-day baseline (17 impressions, position 30.6), and the position of "bimbel bumn" against 29.3.
 
-## Proposed evaluation rule (owner to confirm)
+## Evaluation rule (owner approved 30 December 2026)
 
 Same as the pppk paruh waktu title test: roll back only if impressions drop more than 30% and average position worsens by more than 3. Record CTR but do not use it as a trigger: the volume is too low.
+
+## Comments
+
+2026-12-30:
+
+- Commit `0f16457` was pushed on 2026-12-17 at 14:01 WIB. Production serves the new title and the new lead (checked 2026-12-30).
+- The day 28 and day 56 checkbox stays open until those evaluations are done.
+- `553af08` (pushed 2026-12-26) also added main city links to the exam-track pages, including `/bimbel-bumn`. Read the evaluation with that in mind: the result no longer isolates the title and lead.
