@@ -5,7 +5,7 @@ Blocked by: 02, plus 28 full days of data after the deploy
 
 ## Steps
 
-1. The owner fills in `PROJECT_ID` and `PROPERTY_ID` in `../field-cwv-p75.sql`, runs it in BigQuery, and pastes the result here. Run it before day 60 after the deploy, because sandbox tables expire then.
+1. The owner runs `../field-cwv-p75.sql` in the BigQuery project `akademi-asn-analytics` and pastes the result here. Run it before day 60 after the deploy, because sandbox tables expire then.
 2. The agent compares each row with the limits: LCP 2500 ms, INP 200 ms, CLS 0.1.
 3. A row with fewer than 100 samples is not enough data. This number is our choice, not a Google rule.
 

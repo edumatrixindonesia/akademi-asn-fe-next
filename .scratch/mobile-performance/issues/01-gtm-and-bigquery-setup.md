@@ -32,5 +32,5 @@ GA4 custom dimensions are not needed: BigQuery receives every event parameter.
 ## Acceptance
 
 - [ ] The GA4 property shows an active BigQuery link with the daily export in `asia-southeast2`.
-- [ ] A dataset `analytics_<property id>` exists with at least one `events_YYYYMMDD` table.
+- [ ] The dataset `analytics_559911960` exists in the project `akademi-asn-analytics`, with at least one `events_YYYYMMDD` table.
 - [ ] `curl -s "https://www.googletagmanager.com/gtm.js?id=GTM-5BKQMCMW" | grep -c web_vitals` prints a number above 0.

@@ -1,5 +1,5 @@
 -- Field p75 of LCP, INP and CLS for mobile visitors, per page type, last 28 full days.
--- BigQuery Standard SQL. Replace PROJECT_ID and PROPERTY_ID before running.
+-- BigQuery Standard SQL.
 -- Limits (p75): LCP 2500 ms, INP 200 ms, CLS 0.1. Fewer than 100 samples: not enough data.
 WITH events AS (
   SELECT
@@ -17,7 +17,7 @@ WITH events AS (
       )
       FROM UNNEST(event_params) WHERE key = 'metric_value'
     ) AS metric_value
-  FROM `PROJECT_ID.analytics_PROPERTY_ID.events_*`
+  FROM `akademi-asn-analytics.analytics_559911960.events_*`
   WHERE _TABLE_SUFFIX BETWEEN
       FORMAT_DATE('%Y%m%d', DATE_SUB(CURRENT_DATE('Asia/Jakarta'), INTERVAL 28 DAY))
       AND FORMAT_DATE('%Y%m%d', DATE_SUB(CURRENT_DATE('Asia/Jakarta'), INTERVAL 1 DAY))
