@@ -3,7 +3,14 @@
 import { useReportWebVitals } from "next/web-vitals";
 
 // Module level: a new function reference would report the same metrics again.
-const report: Parameters<typeof useReportWebVitals>[0] = ({ name, value, id, rating }) => {
+const report: Parameters<typeof useReportWebVitals>[0] = ({
+  name,
+  value,
+  id,
+  rating,
+  navigationType,
+  navigationURL,
+}) => {
   if (name !== "LCP" && name !== "INP" && name !== "CLS") return;
   window.dataLayer = window.dataLayer ?? [];
   window.dataLayer.push({
@@ -12,6 +19,10 @@ const report: Parameters<typeof useReportWebVitals>[0] = ({ name, value, id, rat
     metric_value: value,
     metric_id: id,
     metric_rating: rating,
+    metric_navigation_type: navigationType,
+    // CLS and INP can arrive after a client navigation, when location is already
+    // the next page. Path only, so no gclid or UTM value is sent.
+    metric_page: new URL(navigationURL ?? window.location.href).pathname,
   });
 };
 
