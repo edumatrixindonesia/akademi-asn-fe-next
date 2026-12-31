@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { GoogleAnalytics, GoogleTagManager } from "@next/third-parties/google";
 import { Poppins } from "next/font/google";
 import LeadSourceTracker from "@/components/shared/lead-source-tracker";
+import WebVitalsReporter from "@/components/shared/web-vitals-reporter";
 import { openGraphBase, organizationJsonLd, siteUrl } from "./shared-metadata";
 import "./globals.css";
 
@@ -79,6 +80,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
 
         {children}
         <LeadSourceTracker />
+        {gtmId && <WebVitalsReporter />}
       </body>
       {/* GA4 moves into GTM; load it directly only until GTM is set, so no
           pageview is lost or counted twice. */}
