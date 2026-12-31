@@ -40,3 +40,42 @@ Raw reports and screenshots remain in ignored `.seo-cache/pages/homepage/final-v
 1. Push and deploy this commit through the existing Dokploy workflow and production environment.
 2. Confirm the updated public image sizes, especially Jadwal Belajar (148,868 bytes). The observed production image header is `Cache-Control: public, max-age=0`, so normal revalidation can deliver the updated files.
 3. Notify the agent that deployment is complete. Re-run mobile Google PageSpeed multiple times and compare FCP, LCP, TBT, CLS, and the LCP resource breakdown. Continue only from the remaining measured bottleneck.
+
+## Core Web Vitals audit, 2026-12-31
+
+Targets: median mobile TBT under 200 ms and LCP under 2.0 s on five page types, CLS 0, no visual change. Lighthouse 13.5.0, default simulated throttling.
+
+### Production before (median of 3)
+
+| Page | Score | LCP | TBT | CLS |
+| --- | --- | --- | --- | --- |
+| `/` | 93 | 2.31 s | 258 ms | 0 |
+| `/bimbel-cpns` | 96 | 2.16 s | 196 ms | 0 |
+| `/bimbel-cpns/aceh/kabupaten-aceh-selatan` | 98 | 2.25 s | 141 ms | 0 |
+| `/blog/cara-cek-hasil-seleksi-administrasi-cpns-2026` | 97 | 1.62 s | 182 ms | 0 |
+| `/tryout` | 96 | 2.22 s | 171 ms | 0 |
+
+### Local production build over an HTTP/2 proxy (median of 5, analytics hits blocked)
+
+| Page | LCP before | LCP after | TBT before | TBT after |
+| --- | --- | --- | --- | --- |
+| `/` | 2.48 s | 2.41 s | 90 ms | 88 ms |
+| `/bimbel-cpns` | 2.41 s | 2.40 s | 89 ms | 75 ms |
+| Location page | 2.41 s | 2.40 s | 87 ms | 96 ms |
+| Artikel | 2.10 s | 2.10 s | 112 ms | 93 ms |
+| `/tryout` | 2.33 s | 2.40 s | 84 ms | 83 ms |
+
+The differences are run-to-run noise. The only shipped change adds field reporting.
+
+### Findings
+
+- LCP under 2.0 s is not reachable in simulated throttling without removing framework JavaScript. On `/`, blocking all JavaScript gives 1.59 s. Blocking only the non-framework chunks, an unrealistic upper bound, gives about 2.25 s. Under applied (DevTools) throttling LCP equals FCP at about 2.0 s, so the hero image is not the bottleneck.
+- GTM causes most of the TBT: blocking it takes `/` from 110 ms to 34 ms.
+- Loading GTM with `next/script` `lazyOnload` was measured and reverted. Its long tasks keep the same length and only move later (TBT on `/` 90 ms to 116 ms). Do not retry without trimming the container first.
+- Lab interaction latency at 4x CPU slowdown (menu, carousel, FAQ on `/`, a location page, `/tryout`): 56 to 168 ms, all under the 200 ms INP limit. This is not field INP.
+
+### Open
+
+- Create a GA4 event tag in GTM for the `web_vitals` custom event with parameters `metric_name`, `metric_value`, `metric_id`, `metric_rating`.
+- Remove unused tags from the GTM container; it is the remaining TBT lever.
+- After deployment, re-measure production.
