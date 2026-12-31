@@ -24,7 +24,7 @@ Body, in order:
 2. **Question `h2`s**: each `h2` is phrased as the question people search ("Apa perbedaan CPNS dan PPPK?"), answered in the first sentence beneath it. Use `h3` for sub-points inside an `h2`. Never write `#` (the page owns the `h1`).
 3. **`<BacaJuga>`**: Link 2–5 other published Artikel with `<BacaJuga>`, placed between sections where the reader would want the next step. When fewer than 2 exist, link all of them (0 is allowed).
 4. **`<CtaKonsultasi>`**: exactly once, mid-Artikel.
-5. **Latihan Soal**: for material topics (TWK, TIU, TKP, kompetensi PPPK, tes BUMN) only; one to three `<LatihanSoal>`.
+5. **Latihan Soal**: for material topics (TWK, TIU, TKP, kompetensi PPPK, tes BUMN) only; one to three `<LatihanSoal>`. When the primary Kategori is `latihan-soal`, the questions are the main content: use as many as the topic needs and put them near the start.
 6. **Recap**: the last `h2`, titled "Kesimpulan", in a few sentences or a short list.
 
 Every `h2` holds plain text with letters or digits (its anchor `id` is built from it) and is unique within the Artikel. The Daftar isi appears from three `h2` onwards.
@@ -125,7 +125,7 @@ Use only these, plus standard Markdown: `##` and `###` headings, lists, bold, it
 <CtaKonsultasi topic="Seleksi CPNS" />
 ```
 
-**`<LatihanSoal>`** renders a question with options; the answer sits behind "Lihat jawaban". `options` lists the choice texts without letters, `answer` is the letter, `explanation` says why.
+**`<LatihanSoal>`** renders a question with options; the answer sits behind "Lihat jawaban". `options` lists the choice texts without letters, `answer` is the letter, `explanation` says why. The optional `concept` summarises the concept tested; it appears after the explanation, behind the same "Lihat jawaban".
 
 ```mdx
 <LatihanSoal
@@ -133,6 +133,7 @@ Use only these, plus standard Markdown: `##` and `###` headings, lists, bold, it
   options={["Pilihan pertama", "Pilihan kedua", "Pilihan ketiga"]}
   answer="B"
   explanation="…"
+  concept="…"
 />
 ```
 

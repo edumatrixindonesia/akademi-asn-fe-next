@@ -4,6 +4,91 @@ import type { Artikel } from "@/lib/artikel-schema";
 // data/artikel/{slug}.mdx (lib/artikel.ts fails the build otherwise).
 export const artikel = [
   {
+    slug: "contoh-soal-twk-cpns",
+    title: "Contoh Soal TWK CPNS 2026 dengan Pembahasan dan Ringkasan Materi",
+    description:
+      "10 contoh soal TWK CPNS 2026 dengan kunci dan pembahasan, ringkasan 5 materi resmi, jumlah soal, serta nilai ambang batas 65 untuk kebutuhan umum.",
+    excerpt:
+      "Berlatih dengan 10 contoh soal TWK CPNS beserta kunci dan pembahasannya. Ringkasan materinya mengikuti Kepmen PANRB Nomor 674 Tahun 2026.",
+    kategori: ["latihan-soal", "materi"],
+    examTrack: ["cpns"],
+    cover: {
+      src: "/img/blog/cover-contoh-soal-twk-cpns.jpg",
+      alt: "Contoh Soal TWK CPNS: pembahasan dan ringkasan 5 materi dari Akademi ASN",
+    },
+    penulis: "dimas-maulana",
+    status: "published",
+    publishedAt: "2026-12-31",
+    focusKeyword: "contoh soal twk cpns",
+    related: ["materi-tkp-cpns", "cpns-2026", "cara-cek-hasil-seleksi-administrasi-cpns-2026"],
+    references: [
+      {
+        title:
+          "Keputusan Menteri PANRB Nomor 674 Tahun 2026 tentang Mekanisme Seleksi Pengadaan PNS dan Nilai Ambang Batas SKD Tahun Anggaran 2026",
+        url: "https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf",
+        publisher: "JDIH Kementerian PANRB",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title: "Pemerintah Perpanjang Pendaftaran CPNS 2026 hingga 27 Desember, Simak Lini Masanya",
+        url: "https://www.setneg.go.id/baca/index/pemerintah_perpanjang_pendaftaran_cpns_2026_hingga_27_desember_simak_lini_masanya",
+        publisher: "Kementerian Sekretariat Negara",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title: "Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara",
+        url: "https://peraturan.bpk.go.id/Download/326904/UU%20Nomor%2020%20Tahun%202023.pdf",
+        publisher: "JDIH BPK",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title:
+          "Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan",
+        url: "https://peraturan.bpk.go.id/Download/27970/UU%20Nomor%2024%20Tahun%202009.pdf",
+        publisher: "JDIH BPK",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title:
+          "Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara",
+        url: "https://peraturan.bpk.go.id/Home/Download/114482/UU%20Nomor%2023%20Tahun%202019.pdf",
+        publisher: "JDIH BPK",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title:
+          "Peraturan KPK Nomor 1 Tahun 2026 tentang Perubahan atas Peraturan KPK Nomor 2 Tahun 2019 tentang Pelaporan Gratifikasi",
+        url: "https://peraturan.go.id/files/peraturan-kpk-no-1-tahun-2026.pdf",
+        publisher: "Peraturan.go.id",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title: "Peraturan KPK Nomor 2 Tahun 2019 tentang Pelaporan Gratifikasi",
+        url: "https://peraturan.go.id/files/bn1438-2019.pdf",
+        publisher: "Peraturan.go.id",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title: "Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 dalam Satu Naskah",
+        url: "https://jdih.bkn.go.id/common/dokumen/UUD%20NEGARA%20RI%201945.pdf",
+        publisher: "JDIH BKN",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title: "EYD V: Kata Depan",
+        url: "https://ejaan.kemendikdasmen.go.id/eyd/penulisan-kata/kata-depan/",
+        publisher: "Badan Bahasa, Kemendikdasmen",
+        accessedAt: "2026-12-31",
+      },
+      {
+        title: "EYD V: Tanda Koma",
+        url: "https://ejaan.kemendikdasmen.go.id/eyd/penggunaan-tanda-baca/tanda-koma/",
+        publisher: "Badan Bahasa, Kemendikdasmen",
+        accessedAt: "2026-12-31",
+      },
+    ],
+  },
+  {
     slug: "cara-cek-hasil-seleksi-administrasi-cpns-2026",
     title: "Cara Cek Hasil Seleksi Administrasi CPNS 2026 di SSCASN",
     description:

@@ -3,9 +3,10 @@ export type LatihanSoalProps = {
   options: string[];
   answer: string;
   explanation: string;
+  concept?: string;
 };
 
-const LatihanSoal = ({ question, options, answer, explanation }: LatihanSoalProps) => (
+const LatihanSoal = ({ question, options, answer, explanation, concept }: LatihanSoalProps) => (
   <section className="rounded-xl border p-4">
     <p className="text-sm font-semibold uppercase text-primary-dark">Latihan Soal</p>
     <p className="mt-2 font-medium">{question}</p>
@@ -19,6 +20,11 @@ const LatihanSoal = ({ question, options, answer, explanation }: LatihanSoalProp
       <p className="mt-2">
         <strong>Jawaban: {answer}.</strong> {explanation}
       </p>
+      {concept && (
+        <p className="mt-2">
+          <strong>Konsep yang diuji:</strong> {concept}
+        </p>
+      )}
     </details>
   </section>
 );

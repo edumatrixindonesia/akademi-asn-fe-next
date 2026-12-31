@@ -152,6 +152,7 @@ Sources were read and downloaded again on 24 December 2026; copies are in `bukti
 | `<LatihanSoal>` 3, soal, kunci, dan pembahasan: peserta kebutuhan umum CPNS 2026 dengan TWK 70, TIU 75, dan TKP 170 tidak memenuhi ambang batas karena TIU di bawah 80 (C). | https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf | Lampiran II huruf B | "B. NILAI AMBANG BATAS KEBUTUHAN UMUM 1. 65 (enam puluh lima) untuk TWK; 2. 80 (delapan puluh) untuk TIU; dan 3. 166 (seratus enam puluh enam) untuk TKP." |
 | `<LatihanSoal>` 3, pembahasan: Nilai kumulatif 311 hanya berlaku untuk kebutuhan khusus cumlaude dan diaspora, bersama nilai TIU paling rendah 85. | https://data-jdih.menpan.go.id/dokumen/2026kepmenpanrb674.pdf | Lampiran II huruf C angka 1 | "(cum laude) dan diaspora: a. nilai kumulatif SKD paling rendah 311 (tiga ratus sebelas); dan b. nilai TIU paling rendah 85 (delapan puluh lima)." |
 | `<LatihanSoal>` 3, pilihan pengecoh A, B, D | non-klaim | |  |
+| `<BacaJuga slug="contoh-soal-twk-cpns" />` | non-klaim | | |
 
 ## Kesimpulan
 
