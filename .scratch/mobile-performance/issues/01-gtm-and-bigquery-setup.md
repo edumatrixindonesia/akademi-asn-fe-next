@@ -33,4 +33,8 @@ GA4 custom dimensions are not needed: BigQuery receives every event parameter.
 
 - [ ] The GA4 property shows an active BigQuery link with the daily export in `asia-southeast2`.
 - [ ] The dataset `analytics_559911960` exists in the project `akademi-asn-analytics`, with at least one `events_YYYYMMDD` table.
-- [ ] `curl -s "https://www.googletagmanager.com/gtm.js?id=GTM-5BKQMCMW" | grep -c web_vitals` prints a number above 0.
+- [x] `curl -s "https://www.googletagmanager.com/gtm.js?id=GTM-5BKQMCMW" | grep -c web_vitals` prints a number above 0.
+
+## Comments
+
+2026-12-31: The owner published the GTM tag. The live container gained only the `web_vitals` tag, its trigger and six variables; the existing tags are unchanged. A local production build sent each event once to `G-DXRHYGJP1B` with all six parameters (requests were intercepted, so no test data reached GA4). The BigQuery link is reported by the owner; the first table is still to be confirmed.
