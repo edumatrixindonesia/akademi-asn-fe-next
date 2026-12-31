@@ -67,15 +67,34 @@ Targets: median mobile TBT under 200 ms and LCP under 2.0 s on five page types, 
 
 The differences are run-to-run noise. The only shipped change adds field reporting.
 
+### Result against the targets
+
+| Target | Result |
+| --- | --- |
+| TBT under 200 ms | Met locally on all five pages (75 to 96 ms). In production, before the change, met on four; `/` was 258 ms. |
+| LCP under 2.0 s | Met only on the Artikel in production (1.62 s). The other four were 2.16 to 2.31 s; locally all five were 2.10 to 2.41 s. |
+| CLS 0 | Met in every simulated run. Under DevTools throttling `/` had 0.044, see Findings. |
+| No visual change | The shipped component renders nothing. No screenshot comparison was made. |
+
+The owner accepted this result on 2026-12-31. Lab tuning stops here. Reopen it only when real visitors exceed one of these p75 limits: LCP 2.5 s, INP 200 ms, CLS 0.1 (`issues/03-read-field-p75.md`).
+
 ### Findings
 
-- LCP under 2.0 s is not reachable in simulated throttling without removing framework JavaScript. On `/`, blocking all JavaScript gives 1.59 s. Blocking only the non-framework chunks, an unrealistic upper bound, gives about 2.25 s. Under applied (DevTools) throttling LCP equals FCP at about 2.0 s, so the hero image is not the bottleneck.
+Per-run values are in `SUMMARY-2026-12-31.json`. The blocking experiments ran three times each on `/` in the local setup, with their own baseline (LCP 2.33 s, TBT 110 ms), so they are not comparable with the five-run table above.
+
+- On `/` in this local setup, simulated LCP stayed above 2.0 s unless framework JavaScript was removed. Blocking all JavaScript gives 1.59 s. Blocking only the non-framework chunks gives 2.25 s. Both also stop GTM from loading, because it loads after hydration. This does not hold for every page or setup: the Artikel reached 1.62 s in production, and an October build of `/` had a median of 1.97 s (`SUMMARY.json`).
+- Under applied (DevTools) throttling, LCP on `/` equals FCP at about 2.0 s, so the hero image is not the bottleneck there.
+- Under the same DevTools throttling, `/` had CLS 0.044 in all three runs. Lighthouse names the web fonts as the cause; the hero foreground image moves. It is below the 0.1 limit and was left as is.
 - GTM causes most of the TBT: blocking it takes `/` from 110 ms to 34 ms.
-- Loading GTM with `next/script` `lazyOnload` was measured and reverted. Its long tasks keep the same length and only move later (TBT on `/` 90 ms to 116 ms). Do not retry without trimming the container first.
+- Loading GTM with `next/script` `lazyOnload` was measured and reverted. Its long tasks keep the same length and only move later (TBT on `/` 90 ms to 116 ms, five runs each).
+- The published container has no unused tag to remove. On 2026-12-31 `GTM-5BKQMCMW` held only GA4, the `Click to Chat` GA4 event, the Google Ads conversion, the conversion linker, and the Google Ads tag.
 - Lab interaction latency at 4x CPU slowdown (menu, carousel, FAQ on `/`, a location page, `/tryout`): 56 to 168 ms, all under the 200 ms INP limit. This is not field INP.
 
-### Open
+### Field reporting
 
-- Create a GA4 event tag in GTM for the `web_vitals` custom event with parameters `metric_name`, `metric_value`, `metric_id`, `metric_rating`.
-- Remove unused tags from the GTM container; it is the remaining TBT lever.
-- After deployment, re-measure production.
+- `components/shared/web-vitals-reporter.tsx` sends a `web_vitals` event with `metric_name`, `metric_value`, `metric_id`, `metric_rating`, `metric_navigation_type`, and `metric_page`.
+- `metric_page` is needed because Next.js reports soft navigations: a browser test showed the INP of `/` arriving when the URL was already `/bimbel-cpns`.
+- CLS and INP can be sent several times with the same `metric_id`. Keep only the last value per `metric_id`.
+- p75 is read from the GA4 export in BigQuery with `field-cwv-p75.sql`, because GA4 reports can neither compute p75 nor keep the last value per `metric_id`.
+
+Follow-up work is in `issues/`.
