@@ -67,12 +67,25 @@ Targets: median mobile TBT under 200 ms and LCP under 2.0 s on five page types, 
 
 The differences are run-to-run noise. The only shipped change adds field reporting.
 
+### Production after (live 2026-12-31 14:05 WIB, analytics hits blocked)
+
+| Page | Runs | Score | LCP before | LCP after | TBT before | TBT after | CLS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/` | 6 | 94 | 2.31 s | 2.40 s | 258 ms | 207 ms | 0 |
+| `/bimbel-cpns` | 5 | 98 | 2.16 s | 2.30 s | 196 ms | 134 ms | 0 |
+| Location page | 3 | 98 | 2.25 s | 2.24 s | 141 ms | 98 ms | 0 |
+| Artikel | 3 | 98 | 1.62 s | 1.69 s | 182 ms | 129 ms | 0 |
+| `/tryout` | 3 | 97 | 2.22 s | 2.25 s | 171 ms | 138 ms | 0 |
+
+- No clear regression: the LCP differences are smaller than the spread between runs. Do not read the lower TBT as an improvement, because these runs blocked analytics requests and the runs before did not.
+- One homepage run had LCP 5.54 s. The hero image took 932 ms instead of 45 to 76 ms, which fits an empty image cache after the deploy. A direct check confirmed the cost: the first request for a size is an `x-nextjs-cache: MISS` of 1.0 to 1.7 s, and the repeat is a `HIT` of 0.1 to 0.2 s. So the first visitors after a deploy can see a slow LCP. Nothing was changed for this.
+
 ### Result against the targets
 
 | Target | Result |
 | --- | --- |
-| TBT under 200 ms | Met locally on all five pages (75 to 96 ms). In production, before the change, met on four; `/` was 258 ms. |
-| LCP under 2.0 s | Met only on the Artikel in production (1.62 s). The other four were 2.16 to 2.31 s; locally all five were 2.10 to 2.41 s. |
+| TBT under 200 ms | Met locally on all five pages (75 to 96 ms). In production, met on four pages before and after the change; `/` was 258 ms before and 207 ms after. |
+| LCP under 2.0 s | Met only on the Artikel in production (1.62 s before, 1.69 s after). The other four were 2.16 to 2.31 s before and 2.24 to 2.40 s after; locally all five were 2.10 to 2.41 s. |
 | CLS 0 | Met in every simulated run. Under DevTools throttling `/` had 0.044, see Findings. |
 | No visual change | The shipped component renders nothing. No screenshot comparison was made. |
 

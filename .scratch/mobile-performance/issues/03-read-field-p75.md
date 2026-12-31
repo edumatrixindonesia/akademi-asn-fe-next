@@ -1,11 +1,11 @@
 # 03. Read the field p75 after 28 days
 
 Status: ready-for-agent
-Blocked by: 02, plus 28 full days of data after the deploy
+Blocked by: 28 full days of data. The reporter went live 2026-12-31 14:05 WIB, so read it from 2027-01-30.
 
 ## Steps
 
-1. The owner runs `../field-cwv-p75.sql` in the BigQuery project `akademi-asn-analytics` and pastes the result here. Run it before day 60 after the deploy, because sandbox tables expire then.
+1. The owner runs `../field-cwv-p75.sql` in the BigQuery project `akademi-asn-analytics` and pastes the result here. Run it before the end of February 2027, because sandbox tables expire after 60 days.
 2. The agent compares each row with the limits: LCP 2500 ms, INP 200 ms, CLS 0.1.
 3. A row with fewer than 100 samples is not enough data. This number is our choice, not a Google rule.
 

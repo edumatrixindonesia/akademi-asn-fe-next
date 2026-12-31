@@ -1,6 +1,6 @@
 # 02. Re-measure production after the deploy
 
-Status: ready-for-agent
+Status: done
 Blocked by: 01, and the owner-approved push and deploy
 
 ## Steps
@@ -13,5 +13,9 @@ Blocked by: 01, and the owner-approved push and deploy
 ## Acceptance
 
 - [ ] `web_vitals` reaches GA4 from production with all six parameters.
-- [ ] The report has a "Production after" table.
-- [ ] The deploy date is recorded here, because ticket 03 starts 29 days later.
+- [x] The report has a "Production after" table.
+- [x] The deploy date is recorded here: live 2026-12-31 14:05 WIB. Ticket 03 starts 2027-01-30.
+
+## Comments
+
+2026-12-31: Production sends LCP, INP and CLS to `G-DXRHYGJP1B` with all six parameters and the right `metric_page`, also after a client navigation. The first checkbox stays empty: the test requests were intercepted to keep test data out of GA4, so arrival in GA4 is confirmed with the first BigQuery table (ticket 01).
