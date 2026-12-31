@@ -12,10 +12,12 @@ Blocked by: 01, and the owner-approved push and deploy
 
 ## Acceptance
 
-- [ ] `web_vitals` reaches GA4 from production with all six parameters.
+- [x] `web_vitals` reaches GA4 from production with all six parameters.
 - [x] The report has a "Production after" table.
 - [x] The deploy date is recorded here: live 2026-12-31 14:05 WIB. Ticket 03 starts 2027-01-30.
 
 ## Comments
 
 2026-12-31: Production sends LCP, INP and CLS to `G-DXRHYGJP1B` with all six parameters and the right `metric_page`, also after a client navigation. The first checkbox stays empty: the test requests were intercepted to keep test data out of GA4, so arrival in GA4 is confirmed with the first BigQuery table (ticket 01).
+
+2026-12-31, later: The owner saw `web_vitals` in the GA4 Realtime report, so the first checkbox is now met. The six parameters were checked in the production request, not in GA4. The first BigQuery table is still open in ticket 01.
